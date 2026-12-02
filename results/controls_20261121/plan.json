@@ -1,0 +1,491 @@
+{
+  "created_utc": "2026-11-21 05:15:17",
+  "evaluation_environment_seeds": [
+    300000,
+    300001,
+    300002,
+    300003,
+    300004,
+    300005,
+    300006,
+    300007,
+    300008,
+    300009,
+    300010,
+    300011,
+    300012,
+    300013,
+    300014,
+    300015,
+    300016,
+    300017,
+    300018,
+    300019,
+    300020,
+    300021,
+    300022,
+    300023,
+    300024,
+    300025,
+    300026,
+    300027,
+    300028,
+    300029,
+    300030,
+    300031,
+    300032,
+    300033,
+    300034,
+    300035,
+    300036,
+    300037,
+    300038,
+    300039,
+    300040,
+    300041,
+    300042,
+    300043,
+    300044,
+    300045,
+    300046,
+    300047,
+    300048,
+    300049,
+    300050,
+    300051,
+    300052,
+    300053,
+    300054,
+    300055,
+    300056,
+    300057,
+    300058,
+    300059,
+    300060,
+    300061,
+    300062,
+    300063,
+    300064,
+    300065,
+    300066,
+    300067,
+    300068,
+    300069,
+    300070,
+    300071,
+    300072,
+    300073,
+    300074,
+    300075,
+    300076,
+    300077,
+    300078,
+    300079,
+    300080,
+    300081,
+    300082,
+    300083,
+    300084,
+    300085,
+    300086,
+    300087,
+    300088,
+    300089,
+    300090,
+    300091,
+    300092,
+    300093,
+    300094,
+    300095,
+    300096,
+    300097,
+    300098,
+    300099
+  ],
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "baseline_noise_seeds": [
+    42,
+    43,
+    44
+  ],
+  "adapted_policy_seed": 42,
+  "compiler_protocol": "--xla_gpu_autotune_level=0",
+  "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+  "frozen_base_checkpoint": "/2025233210/lmx/RoboTwin/policy/pi05/checkpoints/pi05_robotwin_8gpu_bs64_10k_blocks_ranking_rgb/blocks_ranking_rgb_8gpu/10000",
+  "original_head_sha256": "da6144a7956f41da151e8cf9bfd49290566e47c0be9722f3cfee2fc2f07ca2b6",
+  "workers": [
+    {
+      "gpu": 0,
+      "socket": "/2025233210/lmx/paper_reproduction_2607_08877/parallel_runtime/repro_gpu0.sock"
+    },
+    {
+      "gpu": 1,
+      "socket": "/2025233210/lmx/paper_reproduction_2607_08877/parallel_runtime/repro_gpu1.sock"
+    },
+    {
+      "gpu": 2,
+      "socket": "/2025233210/lmx/paper_reproduction_2607_08877/parallel_runtime/repro_gpu2.sock"
+    },
+    {
+      "gpu": 3,
+      "socket": "/2025233210/lmx/paper_reproduction_2607_08877/parallel_runtime/repro_gpu3.sock"
+    },
+    {
+      "gpu": 4,
+      "socket": "/2025233210/lmx/paper_reproduction_2607_08877/parallel_runtime/repro_gpu4.sock"
+    },
+    {
+      "gpu": 5,
+      "socket": "/2025233210/lmx/paper_reproduction_2607_08877/parallel_runtime/repro_gpu5.sock"
+    },
+    {
+      "gpu": 6,
+      "socket": "/2025233210/lmx/paper_reproduction_2607_08877/parallel_runtime/repro_gpu6.sock"
+    },
+    {
+      "gpu": 7,
+      "socket": "/2025233210/lmx/paper_reproduction_2607_08877/parallel_runtime/repro_gpu7.sock"
+    }
+  ],
+  "heads": [
+    {
+      "name": "original_latent048",
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+      "kind": "legacy_trained_head",
+      "seed": 42
+    },
+    {
+      "name": "reset_s42",
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/heads/reset_s42.pkl",
+      "kind": "fixed_data_training_schedule",
+      "seed": 42,
+      "mode": "reset"
+    },
+    {
+      "name": "reset_s43",
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/heads/reset_s43.pkl",
+      "kind": "fixed_data_training_schedule",
+      "seed": 43,
+      "mode": "reset"
+    },
+    {
+      "name": "reset_s44",
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/heads/reset_s44.pkl",
+      "kind": "fixed_data_training_schedule",
+      "seed": 44,
+      "mode": "reset"
+    },
+    {
+      "name": "warm_s42",
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/heads/warm_s42.pkl",
+      "kind": "fixed_data_training_schedule",
+      "seed": 42,
+      "mode": "warm"
+    },
+    {
+      "name": "warm_s43",
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/heads/warm_s43.pkl",
+      "kind": "fixed_data_training_schedule",
+      "seed": 43,
+      "mode": "warm"
+    },
+    {
+      "name": "warm_s44",
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/heads/warm_s44.pkl",
+      "kind": "fixed_data_training_schedule",
+      "seed": 44,
+      "mode": "warm"
+    },
+    {
+      "name": "expert_all_s42",
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/heads/expert_all_s42.pkl",
+      "kind": "expert_variant_common_success_sources",
+      "seed": 42,
+      "mode": "reset",
+      "expert_variant": "all"
+    },
+    {
+      "name": "expert_all_s43",
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/heads/expert_all_s43.pkl",
+      "kind": "expert_variant_common_success_sources",
+      "seed": 43,
+      "mode": "reset",
+      "expert_variant": "all"
+    },
+    {
+      "name": "expert_all_s44",
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/heads/expert_all_s44.pkl",
+      "kind": "expert_variant_common_success_sources",
+      "seed": 44,
+      "mode": "reset",
+      "expert_variant": "all"
+    },
+    {
+      "name": "expert_preserve_prefix_s42",
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/heads/expert_preserve_prefix_s42.pkl",
+      "kind": "expert_variant_common_success_sources",
+      "seed": 42,
+      "mode": "reset",
+      "expert_variant": "preserve_prefix"
+    },
+    {
+      "name": "expert_preserve_prefix_s43",
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/heads/expert_preserve_prefix_s43.pkl",
+      "kind": "expert_variant_common_success_sources",
+      "seed": 43,
+      "mode": "reset",
+      "expert_variant": "preserve_prefix"
+    },
+    {
+      "name": "expert_preserve_prefix_s44",
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/heads/expert_preserve_prefix_s44.pkl",
+      "kind": "expert_variant_common_success_sources",
+      "seed": 44,
+      "mode": "reset",
+      "expert_variant": "preserve_prefix"
+    }
+  ],
+  "fixed_datasets": [
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/round_005.npz",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/round_010.npz",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/round_015.npz",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/round_020.npz",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/round_025.npz",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/round_030.npz",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/round_035.npz",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/round_040.npz",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/round_045.npz",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/round_048.npz"
+  ],
+  "steps_per_training_round": 2000,
+  "batch_size": 64,
+  "learning_rate": 0.0001,
+  "buffer_mix": "32 successful-autonomous + 32 intervention per batch",
+  "failure_sources": [
+    {
+      "seed": 100002,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100002",
+      "first_failure": 20.0
+    },
+    {
+      "seed": 100003,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100003",
+      "first_failure": 70.0
+    },
+    {
+      "seed": 100004,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100004",
+      "first_failure": 10.0
+    },
+    {
+      "seed": 100005,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100005",
+      "first_failure": 110.0
+    },
+    {
+      "seed": 100006,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100006",
+      "first_failure": 10.0
+    },
+    {
+      "seed": 100008,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100008",
+      "first_failure": 19.4
+    },
+    {
+      "seed": 100010,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100010",
+      "first_failure": 20.0
+    },
+    {
+      "seed": 100012,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100012",
+      "first_failure": 50.0
+    },
+    {
+      "seed": 100013,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100013",
+      "first_failure": 20.0
+    },
+    {
+      "seed": 100015,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100015",
+      "first_failure": 20.0
+    },
+    {
+      "seed": 100016,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100016",
+      "first_failure": 60.0
+    },
+    {
+      "seed": 100017,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100017",
+      "first_failure": 130.0
+    },
+    {
+      "seed": 100018,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100018",
+      "first_failure": 20.0
+    },
+    {
+      "seed": 100019,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100019",
+      "first_failure": 20.0
+    },
+    {
+      "seed": 100020,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100020",
+      "first_failure": 10.0
+    },
+    {
+      "seed": 100021,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100021",
+      "first_failure": 20.0
+    },
+    {
+      "seed": 100022,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100022",
+      "first_failure": 10.0
+    },
+    {
+      "seed": 100023,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100023",
+      "first_failure": 60.0
+    },
+    {
+      "seed": 100024,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100024",
+      "first_failure": 40.0
+    },
+    {
+      "seed": 100025,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100025",
+      "first_failure": 60.0
+    },
+    {
+      "seed": 100026,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100026",
+      "first_failure": 20.0
+    },
+    {
+      "seed": 100027,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100027",
+      "first_failure": 50.0
+    },
+    {
+      "seed": 100028,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100028",
+      "first_failure": 110.0
+    },
+    {
+      "seed": 100030,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100030",
+      "first_failure": 18.4
+    },
+    {
+      "seed": 100031,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100031",
+      "first_failure": 60.0
+    },
+    {
+      "seed": 100034,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100034",
+      "first_failure": 60.0
+    },
+    {
+      "seed": 100035,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100035",
+      "first_failure": 10.0
+    },
+    {
+      "seed": 100036,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100036",
+      "first_failure": 60.0
+    },
+    {
+      "seed": 100039,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100039",
+      "first_failure": 20.0
+    },
+    {
+      "seed": 100044,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100044",
+      "first_failure": 60.0
+    },
+    {
+      "seed": 100048,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100048",
+      "first_failure": 60.0
+    },
+    {
+      "seed": 100049,
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100049",
+      "first_failure": 50.0
+    }
+  ],
+  "recovery_variants": [
+    "all",
+    "preserve_prefix"
+  ],
+  "gate_variants": [
+    "first_failure",
+    "failure_plus_10s",
+    "uniform_time_seed20261121"
+  ],
+  "recovery_counts": {
+    "expert_first_failure": 64,
+    "gate_additional": 64,
+    "total": 128
+  },
+  "autonomous_buffer_sources": [
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/autonomous_100001",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100009",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100007",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100011",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100014",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100029",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100032",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100033",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100037",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100038",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100040",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100041",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100043",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100042",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100045",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100046",
+    "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100047"
+  ],
+  "matched_expert_training": "Only episode IDs whose first-failure recovery succeeds for both expert variants; same autonomous sources. Both target sets recomputed under fixed compiler protocol.",
+  "scheduled_controls": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C06_recovery_effect",
+    "C07_geometric_audit"
+  ],
+  "total_nominal_evaluation_rollouts": 1600,
+  "phases": [
+    "train_fixed_data_heads",
+    "evaluate_original_and_baseline_400",
+    "evaluate_training_schedule_heads_600",
+    "paired_expert_and_gate_recoveries_128",
+    "invert_common_success_expert_data",
+    "train_expert_heads",
+    "evaluate_expert_heads_600",
+    "analyze"
+  ],
+  "limits": [
+    "C02/C03 reuse fixed data; not a full independent on-policy training-seed replication.",
+    "C04 preserves a conservative stable red/green prefix using privileged object state; its predeclared rule is an expert variant, not an oracle completion label.",
+    "C06 compares recovery outcome/cost at different takeover times on the same failed trajectories; does not claim autonomous-policy gating benefit without retraining every gate variant.",
+    "C07 adds stricter geometry at the recorded final state, without changing official success labels or claiming human annotation/stability-duration validation.",
+    "C05 full on-policy seeds and C08 original-paper benchmarks need separate data collection and benchmark setup; not silently claimed complete by these fixed-data controls."
+  ],
+  "holdout_policy": "No early stopping or model selection based on the 100 heldout scenes; all predefined heads evaluated and all failures retained."
+}

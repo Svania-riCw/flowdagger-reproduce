@@ -1,0 +1,6 @@
+{
+  "stage": "complete",
+  "pid": 313626,
+  "updated_beijing": "2026-11-29 19:41:50",
+  "recovery": "restore existing checkpoint4000; no retraining"
+}

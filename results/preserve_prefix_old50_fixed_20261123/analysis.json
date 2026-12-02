@@ -1,0 +1,36 @@
+{
+  "groups": {
+    "42": {
+      "completed": 50,
+      "successes": 15
+    },
+    "43": {
+      "completed": 50,
+      "successes": 14
+    },
+    "44": {
+      "completed": 50,
+      "successes": 13
+    }
+  },
+  "paired_scenes": 50,
+  "comparisons": {
+    "frozen": {
+      "mean_difference": -0.12,
+      "scene_bootstrap_95": [
+        -0.28,
+        0.03999999999999998
+      ]
+    },
+    "flowdagger": {
+      "mean_difference": -0.14,
+      "scene_bootstrap_95": [
+        -0.25333333333333335,
+        -0.03333333333333335
+      ]
+    }
+  },
+  "initial_checks_passed": 150,
+  "planned": 150,
+  "stage": "complete"
+}

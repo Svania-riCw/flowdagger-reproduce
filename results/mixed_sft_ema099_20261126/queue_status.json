@@ -1,0 +1,15 @@
+{
+  "stage": "complete",
+  "hostname": "28nhs804udlqq-0",
+  "pid": 3871996,
+  "updated_beijing": "2026-11-27 01:30:06",
+  "completed_stages": [
+    "training",
+    "eval_old50",
+    "eval_new100"
+  ],
+  "completed_stage_count": 3,
+  "planned_stage_count": 3,
+  "planned_training_steps": 10000,
+  "planned_evaluation_episodes": 150
+}

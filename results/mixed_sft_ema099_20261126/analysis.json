@@ -1,0 +1,71 @@
+{
+  "updated_beijing": "2026-11-27 01:30:06",
+  "stage": "complete",
+  "training_steps": null,
+  "cohorts": {
+    "old50": {
+      "completed": 50,
+      "planned": 50,
+      "successes": 40,
+      "reference_successes": 37,
+      "ema_minus_no_ema": {
+        "physical_matched": {
+          "scenes": 50,
+          "left_successes": 40,
+          "right_successes": 37,
+          "difference": 0.06,
+          "bootstrap95": [
+            -0.08,
+            0.2
+          ],
+          "left_only_success": 9,
+          "right_only_success": 6
+        },
+        "exact_inputs": {
+          "scenes": 50,
+          "left_successes": 40,
+          "right_successes": 37,
+          "difference": 0.06,
+          "bootstrap95": [
+            -0.08,
+            0.2
+          ],
+          "left_only_success": 9,
+          "right_only_success": 6
+        }
+      }
+    },
+    "new100": {
+      "completed": 100,
+      "planned": 100,
+      "successes": 80,
+      "reference_successes": 74,
+      "ema_minus_no_ema": {
+        "physical_matched": {
+          "scenes": 100,
+          "left_successes": 80,
+          "right_successes": 74,
+          "difference": 0.06,
+          "bootstrap95": [
+            -0.05,
+            0.17
+          ],
+          "left_only_success": 19,
+          "right_only_success": 13
+        },
+        "exact_inputs": {
+          "scenes": 99,
+          "left_successes": 79,
+          "right_successes": 73,
+          "difference": 0.06060606060606061,
+          "bootstrap95": [
+            -0.050505050505050504,
+            0.1717171717171717
+          ],
+          "left_only_success": 19,
+          "right_only_success": 13
+        }
+      }
+    }
+  }
+}

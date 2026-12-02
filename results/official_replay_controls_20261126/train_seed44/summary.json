@@ -1,0 +1,12 @@
+{
+  "completed": true,
+  "seed": 44,
+  "updates": 4000,
+  "replayed_episodes": 41,
+  "intervention_buffer": 235,
+  "autonomous_buffer": 165,
+  "head": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/official_replay_controls_20261126/train_seed44/official_head.pkl",
+  "head_sha256": "46b183552bd1064f3793774ff6694d269b2298d871ba7f9f26f99d14868ee480",
+  "recovered_from_existing_checkpoint": true,
+  "export_restore_check": "exact output match"
+}

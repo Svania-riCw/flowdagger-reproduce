@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "dual_buffer": 1,
+  "dual_buffer_auto_frac": 0.5,
+  "filter_failures": 1,
+  "filter_autonomous": 0,
+  "add_states": 1,
+  "query_freq": 50,
+  "intervention_weight": 1.0,
+  "pre_intervention_weight": 1.0,
+  "discount": 0.99,
+  "bc_steps_per_episode": 100,
+  "bc_batch_size": 256,
+  "seed_expert_episodes": 0,
+  "start_online_updates": 1,
+  "log_interval": 10,
+  "eval_interval": 1000000000,
+  "checkpoint_interval": 1000,
+  "max_steps": 3999,
+  "render": 0,
+  "outputdir": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/official_replay_controls_20261126/train_seed42",
+  "action_magnitude": 3.0,
+  "train_kwargs": {
+    "encoder_type": "vlm_pi0"
+  },
+  "fixed_dataset_sha256": "b350060c190515206f9d777becb5ac5636b44a5ff8ca20754b74cfed8c062040",
+  "official_updates": 4000,
+  "official_loop_bound": "max_steps=updates-1 because upstream loop uses <= and >",
+  "encoder": "official unmasked VLM prefix mean + raw14-D state",
+  "actor_kwargs": {
+    "lr": 0.0001,
+    "hidden_dims": [
+      256,
+      256,
+      256
+    ],
+    "latent_dim": 256,
+    "use_bottleneck": true,
+    "action_magnitude": 3.0,
+    "output_bound": "tanh",
+    "noise_basis_k": 10
+  },
+  "collection": "fixed saved trajectories, not fresh on-policy collection"
+}

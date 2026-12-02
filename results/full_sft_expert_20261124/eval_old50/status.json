@@ -1,0 +1,29 @@
+{
+  "stage": "complete",
+  "updated_beijing": "2026-11-24 16:23:18",
+  "completed": 50,
+  "planned": 50,
+  "successes": 26,
+  "active": {},
+  "comparisons": {
+    "frozen": {
+      "n": 50,
+      "difference": 0.12,
+      "bootstrap95": [
+        -0.06,
+        0.32
+      ],
+      "reference_successes_on_paired": 20
+    },
+    "flowdagger": {
+      "n": 50,
+      "difference": 0.1,
+      "bootstrap95": [
+        -0.1,
+        0.3
+      ],
+      "reference_successes_on_paired": 21
+    }
+  },
+  "errors": []
+}

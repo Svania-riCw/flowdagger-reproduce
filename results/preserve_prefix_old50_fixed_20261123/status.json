@@ -1,0 +1,22 @@
+{
+  "stage": "complete",
+  "updated_utc": "2026-11-23 16:23:04 UTC",
+  "completed": 150,
+  "planned": 150,
+  "groups": {
+    "42": {
+      "completed": 50,
+      "successes": 15
+    },
+    "43": {
+      "completed": 50,
+      "successes": 14
+    },
+    "44": {
+      "completed": 50,
+      "successes": 13
+    }
+  },
+  "active": {},
+  "errors": []
+}

@@ -1,0 +1,6 @@
+{
+  "stage": "complete",
+  "updated_beijing": "2026-11-24 23:01:08",
+  "checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/pretrained_mixed_sft_20261124/train_seed42/checkpoints/9999",
+  "evaluation": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/pretrained_mixed_sft_20261124/eval_old50/status.json"
+}

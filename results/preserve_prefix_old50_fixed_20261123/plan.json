@@ -1,0 +1,218 @@
+{
+  "seeds": [
+    200025,
+    200026,
+    200027,
+    200028,
+    200029,
+    200030,
+    200031,
+    200032,
+    200033,
+    200034,
+    200035,
+    200036,
+    200037,
+    200038,
+    200039,
+    200040,
+    200041,
+    200042,
+    200043,
+    200044,
+    200045,
+    200046,
+    200047,
+    200048,
+    200049,
+    200050,
+    200051,
+    200052,
+    200053,
+    200054,
+    200055,
+    200056,
+    200057,
+    200058,
+    200059,
+    200060,
+    200061,
+    200062,
+    200063,
+    200064,
+    200065,
+    200066,
+    200067,
+    200068,
+    200069,
+    200070,
+    200071,
+    200072,
+    200073,
+    200074
+  ],
+  "heads": {
+    "42": {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/heads/expert_preserve_prefix_s42.pkl",
+      "sha256": "91661d4fc6c6e23df14477307b7cf97deed3158f5fc9a6c7e8bf990520120f97"
+    },
+    "43": {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/heads/expert_preserve_prefix_s43.pkl",
+      "sha256": "542845f17352a63e35baddc0d60ba96ad8e9c7fae1ec97955c227292ba1eb822"
+    },
+    "44": {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/heads/expert_preserve_prefix_s44.pkl",
+      "sha256": "1977d0d5499183dc14d53efc9c389a63f240d38413c63990251c37f5ab4cd92c"
+    }
+  },
+  "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+  "policy_seed": 42,
+  "services": {
+    "0": {
+      "socket": "/tmp/fd_sealab3_20261122_fixed0.sock",
+      "process": {
+        "pid": 1809789,
+        "start_ticks": "565608179",
+        "gpu": "0",
+        "xla_flags": "--xla_gpu_autotune_level=0"
+      },
+      "ping": {
+        "shape": [
+          50,
+          32
+        ],
+        "xla_flags": "--xla_gpu_autotune_level=0",
+        "physical_gpu": "0",
+        "jax_version": "0.5.3"
+      }
+    },
+    "1": {
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock",
+      "process": {
+        "pid": 1809792,
+        "start_ticks": "565608179",
+        "gpu": "1",
+        "xla_flags": "--xla_gpu_autotune_level=0"
+      },
+      "ping": {
+        "shape": [
+          50,
+          32
+        ],
+        "xla_flags": "--xla_gpu_autotune_level=0",
+        "physical_gpu": "1",
+        "jax_version": "0.5.3"
+      }
+    },
+    "2": {
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock",
+      "process": {
+        "pid": 1809795,
+        "start_ticks": "565608179",
+        "gpu": "2",
+        "xla_flags": "--xla_gpu_autotune_level=0"
+      },
+      "ping": {
+        "shape": [
+          50,
+          32
+        ],
+        "xla_flags": "--xla_gpu_autotune_level=0",
+        "physical_gpu": "2",
+        "jax_version": "0.5.3"
+      }
+    },
+    "3": {
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock",
+      "process": {
+        "pid": 1809797,
+        "start_ticks": "565608179",
+        "gpu": "3",
+        "xla_flags": "--xla_gpu_autotune_level=0"
+      },
+      "ping": {
+        "shape": [
+          50,
+          32
+        ],
+        "xla_flags": "--xla_gpu_autotune_level=0",
+        "physical_gpu": "3",
+        "jax_version": "0.5.3"
+      }
+    },
+    "4": {
+      "socket": "/tmp/fd_sealab3_20261122_fixed4.sock",
+      "process": {
+        "pid": 1809800,
+        "start_ticks": "565608179",
+        "gpu": "4",
+        "xla_flags": "--xla_gpu_autotune_level=0"
+      },
+      "ping": {
+        "shape": [
+          50,
+          32
+        ],
+        "xla_flags": "--xla_gpu_autotune_level=0",
+        "physical_gpu": "4",
+        "jax_version": "0.5.3"
+      }
+    },
+    "5": {
+      "socket": "/tmp/fd_sealab3_20261122_fixed5.sock",
+      "process": {
+        "pid": 1809804,
+        "start_ticks": "565608180",
+        "gpu": "5",
+        "xla_flags": "--xla_gpu_autotune_level=0"
+      },
+      "ping": {
+        "shape": [
+          50,
+          32
+        ],
+        "xla_flags": "--xla_gpu_autotune_level=0",
+        "physical_gpu": "5",
+        "jax_version": "0.5.3"
+      }
+    },
+    "6": {
+      "socket": "/tmp/fd_sealab3_20261122_fixed6.sock",
+      "process": {
+        "pid": 1809807,
+        "start_ticks": "565608180",
+        "gpu": "6",
+        "xla_flags": "--xla_gpu_autotune_level=0"
+      },
+      "ping": {
+        "shape": [
+          50,
+          32
+        ],
+        "xla_flags": "--xla_gpu_autotune_level=0",
+        "physical_gpu": "6",
+        "jax_version": "0.5.3"
+      }
+    },
+    "7": {
+      "socket": "/tmp/fd_sealab3_20261122_fixed7.sock",
+      "process": {
+        "pid": 1809812,
+        "start_ticks": "565608180",
+        "gpu": "7",
+        "xla_flags": "--xla_gpu_autotune_level=0"
+      },
+      "ping": {
+        "shape": [
+          50,
+          32
+        ],
+        "xla_flags": "--xla_gpu_autotune_level=0",
+        "physical_gpu": "7",
+        "jax_version": "0.5.3"
+      }
+    }
+  },
+  "reference": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/migration_sealab3_20261122/protocol_crossover_fresh_compile",
+  "reference_sha256": "03d7726609207765240192b921a41fa27ca69d1221bb29c1070948d4fb2d3d53"
+}

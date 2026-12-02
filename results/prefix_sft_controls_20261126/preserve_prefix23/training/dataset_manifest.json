@@ -1,0 +1,699 @@
+{
+  "trajectories": [
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_0/episode_0.hdf5",
+      "sha256": "09b6fe55564dfe5c71665d858c79cd9d01e1acbac177574f62b69e8a701f5bdb",
+      "buffer": "original",
+      "frames": 478,
+      "chunks": 429,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_1/episode_1.hdf5",
+      "sha256": "90d9c4839cf81e08af7eb3a5a84d60c3b2d9362968682372c1d4b37c3223beb6",
+      "buffer": "original",
+      "frames": 450,
+      "chunks": 401,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_10/episode_10.hdf5",
+      "sha256": "14680beb4fa31792acbceaac17f9a5f5ee810c7ccaee99c0d66b29a81a25e753",
+      "buffer": "original",
+      "frames": 447,
+      "chunks": 398,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_11/episode_11.hdf5",
+      "sha256": "4cd9f2c28f5caaea114856b83b7d80b4486a6beb215c1b97ecbd2a1c34aca033",
+      "buffer": "original",
+      "frames": 441,
+      "chunks": 392,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_12/episode_12.hdf5",
+      "sha256": "d2a38a2df69633a5c4bee76609498f32f29f5174838e94ec6182dae5c95decb5",
+      "buffer": "original",
+      "frames": 469,
+      "chunks": 420,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_13/episode_13.hdf5",
+      "sha256": "2670690aff663328f879fc548a269b2277fbc733319d7152cc3694b64bf1a7da",
+      "buffer": "original",
+      "frames": 461,
+      "chunks": 412,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_14/episode_14.hdf5",
+      "sha256": "30dae8855768adbafee43211280c216ac7a68ce2140737f19e65cdb24456641f",
+      "buffer": "original",
+      "frames": 447,
+      "chunks": 398,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_15/episode_15.hdf5",
+      "sha256": "3797c23eb10df8fe04ea26f87e79988c2aa204d8a067c0ad974113d678fc9e9c",
+      "buffer": "original",
+      "frames": 459,
+      "chunks": 410,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_16/episode_16.hdf5",
+      "sha256": "4306d77f4f16763ee7bec3b8537029e1c07de48772ffcd814fa5f621c95ea34c",
+      "buffer": "original",
+      "frames": 456,
+      "chunks": 407,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_17/episode_17.hdf5",
+      "sha256": "fda4302cb3892c01ae0a6328b9d977eb4813bcd3f6acdaf951abc441e8d9ab13",
+      "buffer": "original",
+      "frames": 462,
+      "chunks": 413,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_18/episode_18.hdf5",
+      "sha256": "b361e423fc5076f3503d4dc99db182c14774535c7822a930305647a02013032a",
+      "buffer": "original",
+      "frames": 453,
+      "chunks": 404,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_19/episode_19.hdf5",
+      "sha256": "20c2e1378393a60c6da27d80de7b4863544289326cac8b997df6f41a3a0f88a4",
+      "buffer": "original",
+      "frames": 472,
+      "chunks": 423,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_2/episode_2.hdf5",
+      "sha256": "2451194dfe82fc856d9e9b27e474f73c2d35eee86a046c738f53a99dae51b598",
+      "buffer": "original",
+      "frames": 462,
+      "chunks": 413,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_20/episode_20.hdf5",
+      "sha256": "168b85091d7963c0d3c563b72b58811d942324c99c74a7e938948f1aa7ec2d4e",
+      "buffer": "original",
+      "frames": 457,
+      "chunks": 408,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_21/episode_21.hdf5",
+      "sha256": "c1ab77013e306c5458c5c0a5769b54a239e4bcc4f38cfb84cc34174193896dda",
+      "buffer": "original",
+      "frames": 464,
+      "chunks": 415,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_22/episode_22.hdf5",
+      "sha256": "4b2895ee72b662a5fd6b997e8bc234845aa18cfeec65e58ade8d761d91161a58",
+      "buffer": "original",
+      "frames": 467,
+      "chunks": 418,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_23/episode_23.hdf5",
+      "sha256": "f1dcfa546f5090b0fd49326e797b2915a62b5cdcc917d0b54562a7ed4f012cf0",
+      "buffer": "original",
+      "frames": 484,
+      "chunks": 435,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_24/episode_24.hdf5",
+      "sha256": "e773cbd3ee456091bc6cf345291980e45e85afa6e8893269c428eea02028e488",
+      "buffer": "original",
+      "frames": 467,
+      "chunks": 418,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_25/episode_25.hdf5",
+      "sha256": "7e88d9f6a51c386d03fa7e2cafc40e3c9e28babfb8b2fcf709f3ae844aea764e",
+      "buffer": "original",
+      "frames": 462,
+      "chunks": 413,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_26/episode_26.hdf5",
+      "sha256": "f2b6846ce934ca8b130cfd963144938e04b642563b93c9daf550c9400ca93862",
+      "buffer": "original",
+      "frames": 450,
+      "chunks": 401,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_27/episode_27.hdf5",
+      "sha256": "fc339499508701fcc256acf9d4f5071c39fac68067d430a878a773ed00106cac",
+      "buffer": "original",
+      "frames": 454,
+      "chunks": 405,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_28/episode_28.hdf5",
+      "sha256": "5d861789a5bdb4a9a2ece85287dbd2ea23774a0e281596ec2116513db539b107",
+      "buffer": "original",
+      "frames": 463,
+      "chunks": 414,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_29/episode_29.hdf5",
+      "sha256": "79ec7168244a166a4163a00455bdcf0511fb47997f20bed902846c455e675005",
+      "buffer": "original",
+      "frames": 474,
+      "chunks": 425,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_3/episode_3.hdf5",
+      "sha256": "9951f58aafdd2734f7c942bb3e9711c9701a3ac603c1893612c3dea96bd2e931",
+      "buffer": "original",
+      "frames": 467,
+      "chunks": 418,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_30/episode_30.hdf5",
+      "sha256": "4409622cef1cdf4040a048ea537fadf48c040b8f4cbd187d25b3cb4bd8f4d12e",
+      "buffer": "original",
+      "frames": 459,
+      "chunks": 410,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_31/episode_31.hdf5",
+      "sha256": "99992da78993c442a001a473a527d30baf23ddce7964ac962217845185702008",
+      "buffer": "original",
+      "frames": 449,
+      "chunks": 400,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_32/episode_32.hdf5",
+      "sha256": "9914f7bd33510d4ed5da8db0beaa206f464c03a500645ececa6377abbb687d00",
+      "buffer": "original",
+      "frames": 469,
+      "chunks": 420,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_33/episode_33.hdf5",
+      "sha256": "ccd54a70774e5a7029fef83f472456722a3685c03a5e1c457c212c49b0742b1f",
+      "buffer": "original",
+      "frames": 440,
+      "chunks": 391,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_34/episode_34.hdf5",
+      "sha256": "79c68b2a14a7aebc026f388dd8d380545c760f412262ac3e94cf90cf6b9296c0",
+      "buffer": "original",
+      "frames": 465,
+      "chunks": 416,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_35/episode_35.hdf5",
+      "sha256": "62a226150118683b28c7a5f24197dc1b42caa835499a537f1e57fd0730890f11",
+      "buffer": "original",
+      "frames": 455,
+      "chunks": 406,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_36/episode_36.hdf5",
+      "sha256": "ae142b6d0bfe2d9f53fb980db3bc2e31874f810841856b15bf2e9d11017e26d7",
+      "buffer": "original",
+      "frames": 460,
+      "chunks": 411,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_37/episode_37.hdf5",
+      "sha256": "77d9e769fa4f57ba83fb252d74d68557a93e02b4b09402c30156988d8cfafbb6",
+      "buffer": "original",
+      "frames": 465,
+      "chunks": 416,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_38/episode_38.hdf5",
+      "sha256": "c01bd7c8a649e8ffc34ed18d0cca33f0ef4fcaf061b8c7370a772395b0ed6a5e",
+      "buffer": "original",
+      "frames": 449,
+      "chunks": 400,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_39/episode_39.hdf5",
+      "sha256": "8ee6a2c96565a5c8314298b2d76975ec7019d7ea4e1cd98cb3ef9abce1ea05cb",
+      "buffer": "original",
+      "frames": 471,
+      "chunks": 422,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_4/episode_4.hdf5",
+      "sha256": "8f5670d7f5e5f74b21aeed6fe9aee33fbada636a24819590eb1540f851418e79",
+      "buffer": "original",
+      "frames": 477,
+      "chunks": 428,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_40/episode_40.hdf5",
+      "sha256": "eb25a0faa27d9d86b3bafd7f907428958c3d52fc12e23f66ff488739b2596490",
+      "buffer": "original",
+      "frames": 469,
+      "chunks": 420,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_41/episode_41.hdf5",
+      "sha256": "f503234f6c49042a0bf2fbd5d0679376d0d80f50f4c935e189e25c1877cc326c",
+      "buffer": "original",
+      "frames": 442,
+      "chunks": 393,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_42/episode_42.hdf5",
+      "sha256": "edfc24599e70976c233607779d3133a1eaaf0e4d94b281af50201be78e92cd02",
+      "buffer": "original",
+      "frames": 448,
+      "chunks": 399,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_43/episode_43.hdf5",
+      "sha256": "798a82df52d71c0d49d0b333d0ce254b0a7603fd46b9330f63eae13464ae796c",
+      "buffer": "original",
+      "frames": 464,
+      "chunks": 415,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_44/episode_44.hdf5",
+      "sha256": "15f51dcd24733e593a26c56f59e93b6f0ec1f6dcf892946eeecba32ff1a95949",
+      "buffer": "original",
+      "frames": 466,
+      "chunks": 417,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_45/episode_45.hdf5",
+      "sha256": "1ab11d368fe29bf0e3631aeacc4a4b850a6014c932ac96878fa36eeaedfd1649",
+      "buffer": "original",
+      "frames": 466,
+      "chunks": 417,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_46/episode_46.hdf5",
+      "sha256": "ab9799537c8915b3b3613747b19e81a035b7f05af1b0c8109c4c58602b135331",
+      "buffer": "original",
+      "frames": 461,
+      "chunks": 412,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_47/episode_47.hdf5",
+      "sha256": "22e625e186d8e0d1cb541e7b641c4ead1c8452998a779becfb6cec9d76583404",
+      "buffer": "original",
+      "frames": 467,
+      "chunks": 418,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_48/episode_48.hdf5",
+      "sha256": "e1b8c35fbb7c1db2e63376902c0467f13333c9606d3caa112299f12d0f6ab3b5",
+      "buffer": "original",
+      "frames": 457,
+      "chunks": 408,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_49/episode_49.hdf5",
+      "sha256": "685501782427bc720c9d1628177597adcb480bd8323ea1cf61dae43c704e0712",
+      "buffer": "original",
+      "frames": 475,
+      "chunks": 426,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_5/episode_5.hdf5",
+      "sha256": "13dfbf6e930cb6cbdd282d6db21c67c8cfefe0b9771ac0293379737f9822f23a",
+      "buffer": "original",
+      "frames": 453,
+      "chunks": 404,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_6/episode_6.hdf5",
+      "sha256": "4427091181385ecb0477a4943296a11f4d2c654a69fceb446fa5903676e0fc36",
+      "buffer": "original",
+      "frames": 463,
+      "chunks": 414,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_7/episode_7.hdf5",
+      "sha256": "573fccc275d46c22446ec6aef9a559bf4c731b96de986674c11315d74d6a7927",
+      "buffer": "original",
+      "frames": 461,
+      "chunks": 412,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_8/episode_8.hdf5",
+      "sha256": "23a7a98352c6de20adb100a4ca8b0d204b8743c71fd611e4ef6125d4506764cf",
+      "buffer": "original",
+      "frames": 449,
+      "chunks": 400,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/RoboTwin/policy/pi05/processed_data/blocks_ranking_rgb-aloha-agilex_clean_50-50/episode_9/episode_9.hdf5",
+      "sha256": "3fedba6aa11a572a1f0f08361b22d065fdd1326b2743faae3828cad499be064b",
+      "buffer": "original",
+      "frames": 475,
+      "chunks": 426,
+      "state_key": "observations/qpos",
+      "image_root": "observations/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100003/trajectory.hdf5",
+      "sha256": "d91794fdae4f2c1860d64b1a43e938869e150e5f543ffbdc528d9c0647d5a0e4",
+      "buffer": "intervention",
+      "frames": 300,
+      "chunks": 251,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100005/trajectory.hdf5",
+      "sha256": "2e5ad929d6b69fe415e78fa5935ac0d892bb9ed54f20305b55221cbb3663b6bd",
+      "buffer": "intervention",
+      "frames": 274,
+      "chunks": 225,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100006/trajectory.hdf5",
+      "sha256": "cb9bc5fa0b69e25ac20096be55730b5b2aecb5e8d958e9369e4acd3831c751cb",
+      "buffer": "intervention",
+      "frames": 446,
+      "chunks": 397,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100010/trajectory.hdf5",
+      "sha256": "382ad8224bd1362c37212f8a299778a66fe1fadebc5478963fc92a0294d21e75",
+      "buffer": "intervention",
+      "frames": 442,
+      "chunks": 393,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100012/trajectory.hdf5",
+      "sha256": "b6f67483586c1e76356ebd441b60134fb798a6194dfaad74d059a14c412e450b",
+      "buffer": "intervention",
+      "frames": 287,
+      "chunks": 238,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100013/trajectory.hdf5",
+      "sha256": "506d2df377545e66e2bf5dbb8072a551b41c23feb5ea554c6418db8ed45d124a",
+      "buffer": "intervention",
+      "frames": 421,
+      "chunks": 372,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100015/trajectory.hdf5",
+      "sha256": "5e20f1a212b5de43e17370a4b1fd2d7caa3f9e1de66aae53a444d970835d9c6e",
+      "buffer": "intervention",
+      "frames": 419,
+      "chunks": 370,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100016/trajectory.hdf5",
+      "sha256": "f707c3eab228507e5585d8ab4805e4918cf87cf9e068d04188dc1b7a2af7770e",
+      "buffer": "intervention",
+      "frames": 272,
+      "chunks": 223,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100018/trajectory.hdf5",
+      "sha256": "38a8a8344ee3506d4325e35c5e68f8e6fea1c0d59d0efa83aae376e72bdd5318",
+      "buffer": "intervention",
+      "frames": 412,
+      "chunks": 363,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100020/trajectory.hdf5",
+      "sha256": "5da10826a6130623d4bf90269e3ea1921b796b75ec2d356015ff52b0e5ef12b7",
+      "buffer": "intervention",
+      "frames": 420,
+      "chunks": 371,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100021/trajectory.hdf5",
+      "sha256": "51f416bb386ba00abb9a0feb6361b080d2d705a24b62aa9bb5ab86d000053433",
+      "buffer": "intervention",
+      "frames": 415,
+      "chunks": 366,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100022/trajectory.hdf5",
+      "sha256": "283de34689970d9bb51d5487da978a526910b878899110773e96083b92785c1e",
+      "buffer": "intervention",
+      "frames": 405,
+      "chunks": 356,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100023/trajectory.hdf5",
+      "sha256": "d2237c21a04019cc85b032a6191f014f69579c278e59b131b21f3e1c75136d05",
+      "buffer": "intervention",
+      "frames": 312,
+      "chunks": 263,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100024/trajectory.hdf5",
+      "sha256": "de25929ffc5679ead1046dac2544ea34d0bc8d988cbdc330c742938c6e7ddc6c",
+      "buffer": "intervention",
+      "frames": 381,
+      "chunks": 332,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100025/trajectory.hdf5",
+      "sha256": "c060bd8a2ce2b0f1545c1eb6b32b966a9114747754778ff15bb3bcbdc41ac805",
+      "buffer": "intervention",
+      "frames": 281,
+      "chunks": 232,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100027/trajectory.hdf5",
+      "sha256": "f63896a59f32073441dc00ae59edaf74638e405361acbdd5c4deef1d5ab26e84",
+      "buffer": "intervention",
+      "frames": 289,
+      "chunks": 240,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100030/trajectory.hdf5",
+      "sha256": "f4a7eada80f0e6c378b77d3ebac5fa28a2411a9c35330b33aa57ad8ae7e45c61",
+      "buffer": "intervention",
+      "frames": 454,
+      "chunks": 405,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100031/trajectory.hdf5",
+      "sha256": "7b59966f1149f699a0979a13a2141b9fa0efc31c671c6ce5d0e1ad5f45830a98",
+      "buffer": "intervention",
+      "frames": 281,
+      "chunks": 232,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100034/trajectory.hdf5",
+      "sha256": "6a436a40e5740b975d9e44f674a4a38e4ff4e82d57f35ce851a1d26da5667305",
+      "buffer": "intervention",
+      "frames": 308,
+      "chunks": 259,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100035/trajectory.hdf5",
+      "sha256": "3b02cafff51b2fa9f4c1008836c8cd62212235b5d2192de86908c4d247bc5dc3",
+      "buffer": "intervention",
+      "frames": 435,
+      "chunks": 386,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100036/trajectory.hdf5",
+      "sha256": "a05da67cb2ce2fadd38dc6eeacf7fafb785fcfa48b768fb4766d14020840c11e",
+      "buffer": "intervention",
+      "frames": 295,
+      "chunks": 246,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100044/trajectory.hdf5",
+      "sha256": "d1aa5615237471309823dcae5daad6988e95bb54408dc9a0412a3ba332045a75",
+      "buffer": "intervention",
+      "frames": 282,
+      "chunks": 233,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_preserve_prefix_e100048/trajectory.hdf5",
+      "sha256": "bb2ab5ed1ab79a03715d1202ae29407f8a3a2289f23965146851971409fb3206",
+      "buffer": "intervention",
+      "frames": 261,
+      "chunks": 212,
+      "state_key": "observation/state",
+      "image_root": "observation/images"
+    }
+  ],
+  "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+  "stride": 1,
+  "horizon": 50,
+  "original_episodes": 50,
+  "intervention_episodes": 23,
+  "original_chunks": 20591,
+  "intervention_chunks": 6965,
+  "normalization": "reuse task checkpoint training statistics; no test data",
+  "image_decode": "shared XPolicyLab decode_image_bit; no additional channel swap",
+  "action_semantics": "absolute joint position and gripper targets, transformed with Aloha delta-joint preprocessing",
+  "data_mode": "original_plus_intervention",
+  "expert_variant": "preserve_prefix",
+  "matched_episode_ids": [
+    100003,
+    100005,
+    100006,
+    100010,
+    100012,
+    100013,
+    100015,
+    100016,
+    100018,
+    100020,
+    100021,
+    100022,
+    100023,
+    100024,
+    100025,
+    100027,
+    100030,
+    100031,
+    100034,
+    100035,
+    100036,
+    100044,
+    100048
+  ],
+  "recovery_selection_sha256": "6ea5695016f4e92c3655b220f9a54b41d29fab0d27edb4173cbb622f47df02fa"
+}

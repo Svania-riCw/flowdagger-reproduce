@@ -1,0 +1,11 @@
+{
+  "import_check": "official model server and unchanged upstream actor/loop/buffer load successfully",
+  "integration_fixture": "synthetic CPU integration only; not experimental evidence",
+  "updates": 5,
+  "intervention_buffer_count": 1,
+  "autonomous_buffer_count": 2,
+  "official_checkpoint_export_exact": true,
+  "official_source_hashes_verified": true,
+  "queued_after_ema": true,
+  "upstream_commit": "3426f246510fd67a9e39c3c08bd5b02d586ad688"
+}

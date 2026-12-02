@@ -1,0 +1,85 @@
+{
+  "protocol": "official_fixed_replay_robotwin_v1",
+  "official_commit": "3426f246510fd67a9e39c3c08bd5b02d586ad688",
+  "hostname": "28nhs804udlqq-0",
+  "predecessor": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/mixed_sft_ema099_20261126/queue_status.json",
+  "base_checkpoint": "/2025233210/lmx/RoboTwin/policy/pi05/checkpoints/pi05_robotwin_8gpu_bs64_10k_blocks_ranking_rgb/blocks_ranking_rgb_8gpu/10000",
+  "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+  "source_episodes_sha256": "10b6ba23b0d6338325b445a625715ba1f5d90fd651cd47f9712ba88cf7f1d1ea",
+  "episodes": 48,
+  "autonomous_success_episodes": 16,
+  "rescued_success_episodes": 29,
+  "failed_episodes": 3,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "updates_per_seed": 4000,
+  "algorithm": {
+    "official_actor": true,
+    "official_buffer_routing": true,
+    "official_training_loop": true,
+    "continuous_adam": true,
+    "dual_buffer": 1,
+    "dual_buffer_auto_frac": 0.5,
+    "filter_failures": 1,
+    "noise_basis_k": 10,
+    "output_bound": "tanh",
+    "action_magnitude": 3.0,
+    "bottleneck256": true,
+    "hidden_dims": [
+      256,
+      256,
+      256
+    ],
+    "learning_rate": 0.0001,
+    "batch256": true,
+    "bc_steps_per_episode": 100
+  },
+  "data_adapter": {
+    "state_dim": 14,
+    "cameras": 3,
+    "query_frequency": 50,
+    "prefix": "complete saved autonomous chunks before takeover in finally-rescued episodes",
+    "expert": "saved original29 all-rearrange corrections; nonoverlapping50 frames, tail padded",
+    "feature": "official unmasked prefix-mean VLM feature + raw state",
+    "action_transform": "existing task checkpoint transforms; official perstep FP K10 M5",
+    "initial_expert_seed_episodes": 0,
+    "collection": "fixed historic data, not fresh on-policy",
+    "boundary": "exclude straddling autonomous chunk; no mixed synthetic action sequence"
+  },
+  "evaluation": {
+    "episodes": 450,
+    "old50": [
+      200025,
+      200074
+    ],
+    "new100": [
+      300000,
+      300099
+    ],
+    "policy_seed": 42,
+    "official_success": true,
+    "no_expert": true,
+    "xla_flags": "--xla_gpu_autotune_level=0"
+  },
+  "official_sha256": {
+    "steering_policy.py": "fe82cee07f4ed3d6293341fd5c844cd1733fc45c185bba72840e5eabc7e0e956",
+    "nets.py": "a0af1aed6b1348b58aa9229f23e077e6a42773cfb724b031e92b04098de8830b",
+    "buffer.py": "0739c25246d8d8d5537935b0f316c79f3664b5a5f3ce5d139fd581d5af52664e",
+    "train_utils.py": "03c12cbb9b276bdc1b10bd8c54cf2aedc06eb156fffc4764525a20dec9c9bcdf",
+    "dagger_loop.py": "cf4b1724db552ce6569627538e497379a52186d4b5a553408fa112bb8d7ed97f",
+    "flow_matching_inverter.py": "b5f435aef0c6b7c9ea79fcbd6a63e7f33a7330f3581d90495d16b7ce5a1b3519"
+  },
+  "bridge_sha256": {
+    "official_runtime.py": "5d2efece821b29620e03999d70de30b450786a186b2b987eb3961b928112f6bf",
+    "official_model_server.py": "bcfaf8e295e9a64d7229bb24272d005801755665241cf9dc9e79f2cd7dfce5a5",
+    "official_data_bridge.py": "f8d1b25da8f839a2408d3f44ec42fb83e30f63c89deb48f4342f6f72d2691305",
+    "train_official_replay.py": "42dcb86ab90a33f014a1467b00fd1d3538e63b5cffe9ff6a9cf2e342c03c7244",
+    "evaluate_official_heads.py": "2e2338bfa334b577aec8450ffd9b46ae7f33dc7b304774cadec1f2f38c102ebd",
+    "analyze_official_replay.py": "86fce235e8d82ef27b34909e7f4a78121161340541de16553eabc51e96eb553d",
+    "run_official_replay_queue.py": "892173323faf77a4b3f11685bd2c2daace94efbeb9c743969c5830106f6c8e37"
+  },
+  "dependencies": "isolated .runtime/official_deps; existing JAX0.5.3 runtime retained, TFP compatibility symbol export only"
+}

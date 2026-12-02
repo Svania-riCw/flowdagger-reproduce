@@ -1,0 +1,150 @@
+{
+  "stage": "complete",
+  "updated_beijing": "2026-11-29 19:41:50",
+  "cohorts": {
+    "old50": {
+      "seeds": {
+        "42": {
+          "completed": 50,
+          "successes": 18
+        },
+        "43": {
+          "completed": 50,
+          "successes": 14
+        },
+        "44": {
+          "completed": 50,
+          "successes": 20
+        }
+      },
+      "comparisons": {
+        "frozen": {
+          "physical_matched": {
+            "scenes": 50,
+            "difference": -0.05333333333333336,
+            "bootstrap95": [
+              -0.21333333333333335,
+              0.10666666666666665
+            ]
+          },
+          "exact_inputs": {
+            "scenes": 44,
+            "difference": -0.04545454545454548,
+            "bootstrap95": [
+              -0.2196969696969697,
+              0.12878787878787876
+            ]
+          }
+        },
+        "flowdagger": {
+          "physical_matched": {
+            "scenes": 50,
+            "difference": -0.07333333333333336,
+            "bootstrap95": [
+              -0.20000000000000004,
+              0.05333333333333332
+            ]
+          },
+          "exact_inputs": {
+            "scenes": 44,
+            "difference": -0.04545454545454548,
+            "bootstrap95": [
+              -0.18181818181818182,
+              0.08333333333333331
+            ]
+          }
+        },
+        "mixed_sft": {
+          "physical_matched": {
+            "scenes": 50,
+            "difference": -0.3933333333333334,
+            "bootstrap95": [
+              -0.5533333333333333,
+              -0.23333333333333336
+            ]
+          },
+          "exact_inputs": {
+            "scenes": 44,
+            "difference": -0.36363636363636365,
+            "bootstrap95": [
+              -0.537878787878788,
+              -0.18939393939393945
+            ]
+          }
+        }
+      }
+    },
+    "new100": {
+      "seeds": {
+        "42": {
+          "completed": 100,
+          "successes": 42
+        },
+        "43": {
+          "completed": 100,
+          "successes": 40
+        },
+        "44": {
+          "completed": 100,
+          "successes": 40
+        }
+      },
+      "comparisons": {
+        "frozen": {
+          "physical_matched": {
+            "scenes": 100,
+            "difference": 0.09666666666666666,
+            "bootstrap95": [
+              -0.006666666666666683,
+              0.2
+            ]
+          },
+          "exact_inputs": {
+            "scenes": 88,
+            "difference": 0.09090909090909088,
+            "bootstrap95": [
+              -0.015151515151515173,
+              0.19696969696969696
+            ]
+          }
+        },
+        "flowdagger": {
+          "physical_matched": {
+            "scenes": 100,
+            "difference": -0.023333333333333352,
+            "bootstrap95": [
+              -0.1166666666666667,
+              0.06999999999999998
+            ]
+          },
+          "exact_inputs": {
+            "scenes": 88,
+            "difference": -0.04545454545454548,
+            "bootstrap95": [
+              -0.14393939393939395,
+              0.049242424242424226
+            ]
+          }
+        },
+        "mixed_sft": {
+          "physical_matched": {
+            "scenes": 100,
+            "difference": -0.33333333333333337,
+            "bootstrap95": [
+              -0.44666666666666666,
+              -0.22
+            ]
+          },
+          "exact_inputs": {
+            "scenes": 88,
+            "difference": -0.3068181818181818,
+            "bootstrap95": [
+              -0.42424242424242437,
+              -0.18181818181818182
+            ]
+          }
+        }
+      }
+    }
+  }
+}

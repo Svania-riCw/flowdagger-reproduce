@@ -1,0 +1,77 @@
+{
+  "stage": "complete",
+  "updated_beijing": "2026-11-26 15:58:46",
+  "completed": 50,
+  "planned": 50,
+  "successes": 31,
+  "active": {},
+  "image_drift_seeds": [
+    200031,
+    200039,
+    200047,
+    200055
+  ],
+  "errors": {},
+  "cohorts": {
+    "all_physical_matched": {
+      "completed": 50,
+      "successes": 31,
+      "comparisons": {
+        "frozen": {
+          "difference": 0.22,
+          "bootstrap95": [
+            0.08,
+            0.36
+          ],
+          "reference_successes": 20
+        },
+        "flowdagger": {
+          "difference": 0.2,
+          "bootstrap95": [
+            0.02,
+            0.38
+          ],
+          "reference_successes": 21
+        },
+        "recovery_sft": {
+          "difference": 0.1,
+          "bootstrap95": [
+            -0.1,
+            0.3
+          ],
+          "reference_successes": 26
+        }
+      }
+    },
+    "exact_images_only": {
+      "completed": 46,
+      "successes": 29,
+      "comparisons": {
+        "frozen": {
+          "difference": 0.21739130434782608,
+          "bootstrap95": [
+            0.06521739130434782,
+            0.3695652173913043
+          ],
+          "reference_successes": 19
+        },
+        "flowdagger": {
+          "difference": 0.21739130434782608,
+          "bootstrap95": [
+            0.021739130434782608,
+            0.41304347826086957
+          ],
+          "reference_successes": 19
+        },
+        "recovery_sft": {
+          "difference": 0.10869565217391304,
+          "bootstrap95": [
+            -0.08695652173913043,
+            0.30434782608695654
+          ],
+          "reference_successes": 24
+        }
+      }
+    }
+  }
+}

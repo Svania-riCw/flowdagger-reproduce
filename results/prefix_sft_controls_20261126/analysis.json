@@ -1,0 +1,390 @@
+{
+  "updated_beijing": "2026-11-26 17:18:07",
+  "queue_stage": "complete",
+  "cohorts": {
+    "old50": {
+      "outcomes": {
+        "preserve_prefix23": {
+          "completed": 50,
+          "planned": 50,
+          "successes": 38
+        },
+        "all23": {
+          "completed": 50,
+          "planned": 50,
+          "successes": 35
+        },
+        "original50": {
+          "completed": 50,
+          "planned": 50,
+          "successes": 31
+        },
+        "legacy29": {
+          "completed": 50,
+          "planned": 50,
+          "successes": 37
+        },
+        "frozen": {
+          "completed": 50,
+          "planned": 50,
+          "successes": 20
+        },
+        "flowdagger": {
+          "completed": 50,
+          "planned": 50,
+          "successes": 21
+        }
+      },
+      "contrasts": {
+        "preserve_prefix23_minus_all23": {
+          "physical_matched": {
+            "scenes": 50,
+            "left_successes": 38,
+            "right_successes": 35,
+            "difference": 0.06,
+            "bootstrap95": [
+              -0.12,
+              0.22
+            ],
+            "left_only_success": 11,
+            "right_only_success": 8
+          },
+          "exact_inputs": {
+            "scenes": 46,
+            "left_successes": 34,
+            "right_successes": 32,
+            "difference": 0.043478260869565216,
+            "bootstrap95": [
+              -0.13043478260869565,
+              0.21739130434782608
+            ],
+            "left_only_success": 10,
+            "right_only_success": 8
+          }
+        },
+        "preserve_prefix23_minus_original50": {
+          "physical_matched": {
+            "scenes": 50,
+            "left_successes": 38,
+            "right_successes": 31,
+            "difference": 0.14,
+            "bootstrap95": [
+              -0.02,
+              0.3
+            ],
+            "left_only_success": 12,
+            "right_only_success": 5
+          },
+          "exact_inputs": {
+            "scenes": 46,
+            "left_successes": 34,
+            "right_successes": 29,
+            "difference": 0.10869565217391304,
+            "bootstrap95": [
+              -0.043478260869565216,
+              0.26141304347825295
+            ],
+            "left_only_success": 10,
+            "right_only_success": 5
+          }
+        },
+        "all23_minus_original50": {
+          "physical_matched": {
+            "scenes": 50,
+            "left_successes": 35,
+            "right_successes": 31,
+            "difference": 0.08,
+            "bootstrap95": [
+              -0.08,
+              0.24
+            ],
+            "left_only_success": 10,
+            "right_only_success": 6
+          },
+          "exact_inputs": {
+            "scenes": 44,
+            "left_successes": 31,
+            "right_successes": 28,
+            "difference": 0.06818181818181818,
+            "bootstrap95": [
+              -0.11363636363636363,
+              0.22727272727272727
+            ],
+            "left_only_success": 9,
+            "right_only_success": 6
+          }
+        },
+        "preserve_prefix23_minus_flowdagger": {
+          "physical_matched": {
+            "scenes": 50,
+            "left_successes": 38,
+            "right_successes": 21,
+            "difference": 0.34,
+            "bootstrap95": [
+              0.16,
+              0.5
+            ],
+            "left_only_success": 21,
+            "right_only_success": 4
+          },
+          "exact_inputs": {
+            "scenes": 50,
+            "left_successes": 38,
+            "right_successes": 21,
+            "difference": 0.34,
+            "bootstrap95": [
+              0.16,
+              0.5
+            ],
+            "left_only_success": 21,
+            "right_only_success": 4
+          }
+        },
+        "all23_minus_flowdagger": {
+          "physical_matched": {
+            "scenes": 50,
+            "left_successes": 35,
+            "right_successes": 21,
+            "difference": 0.28,
+            "bootstrap95": [
+              0.08,
+              0.48
+            ],
+            "left_only_success": 21,
+            "right_only_success": 7
+          },
+          "exact_inputs": {
+            "scenes": 46,
+            "left_successes": 32,
+            "right_successes": 19,
+            "difference": 0.2826086956521739,
+            "bootstrap95": [
+              0.06521739130434782,
+              0.4782608695652174
+            ],
+            "left_only_success": 20,
+            "right_only_success": 7
+          }
+        },
+        "preserve_prefix23_minus_legacy29": {
+          "physical_matched": {
+            "scenes": 50,
+            "left_successes": 38,
+            "right_successes": 37,
+            "difference": 0.02,
+            "bootstrap95": [
+              -0.12,
+              0.16
+            ],
+            "left_only_success": 7,
+            "right_only_success": 6
+          },
+          "exact_inputs": {
+            "scenes": 50,
+            "left_successes": 38,
+            "right_successes": 37,
+            "difference": 0.02,
+            "bootstrap95": [
+              -0.12,
+              0.16
+            ],
+            "left_only_success": 7,
+            "right_only_success": 6
+          }
+        }
+      }
+    },
+    "new100": {
+      "outcomes": {
+        "preserve_prefix23": {
+          "completed": 100,
+          "planned": 100,
+          "successes": 64
+        },
+        "all23": {
+          "completed": 100,
+          "planned": 100,
+          "successes": 67
+        },
+        "original50": {
+          "completed": 100,
+          "planned": 100,
+          "successes": 59
+        },
+        "legacy29": {
+          "completed": 100,
+          "planned": 100,
+          "successes": 74
+        },
+        "frozen": {
+          "completed": 100,
+          "planned": 100,
+          "successes": 31
+        },
+        "flowdagger": {
+          "completed": 100,
+          "planned": 100,
+          "successes": 43
+        }
+      },
+      "contrasts": {
+        "preserve_prefix23_minus_all23": {
+          "physical_matched": {
+            "scenes": 100,
+            "left_successes": 64,
+            "right_successes": 67,
+            "difference": -0.03,
+            "bootstrap95": [
+              -0.14,
+              0.08
+            ],
+            "left_only_success": 15,
+            "right_only_success": 18
+          },
+          "exact_inputs": {
+            "scenes": 91,
+            "left_successes": 58,
+            "right_successes": 62,
+            "difference": -0.04395604395604396,
+            "bootstrap95": [
+              -0.15384615384615385,
+              0.06593406593406594
+            ],
+            "left_only_success": 12,
+            "right_only_success": 16
+          }
+        },
+        "preserve_prefix23_minus_original50": {
+          "physical_matched": {
+            "scenes": 100,
+            "left_successes": 64,
+            "right_successes": 59,
+            "difference": 0.05,
+            "bootstrap95": [
+              -0.08,
+              0.18
+            ],
+            "left_only_success": 25,
+            "right_only_success": 20
+          },
+          "exact_inputs": {
+            "scenes": 100,
+            "left_successes": 64,
+            "right_successes": 59,
+            "difference": 0.05,
+            "bootstrap95": [
+              -0.08,
+              0.18
+            ],
+            "left_only_success": 25,
+            "right_only_success": 20
+          }
+        },
+        "all23_minus_original50": {
+          "physical_matched": {
+            "scenes": 100,
+            "left_successes": 67,
+            "right_successes": 59,
+            "difference": 0.08,
+            "bootstrap95": [
+              -0.05,
+              0.21
+            ],
+            "left_only_success": 26,
+            "right_only_success": 18
+          },
+          "exact_inputs": {
+            "scenes": 91,
+            "left_successes": 62,
+            "right_successes": 57,
+            "difference": 0.054945054945054944,
+            "bootstrap95": [
+              -0.07692307692307693,
+              0.18681318681318682
+            ],
+            "left_only_success": 22,
+            "right_only_success": 17
+          }
+        },
+        "preserve_prefix23_minus_flowdagger": {
+          "physical_matched": {
+            "scenes": 100,
+            "left_successes": 64,
+            "right_successes": 43,
+            "difference": 0.21,
+            "bootstrap95": [
+              0.09,
+              0.33
+            ],
+            "left_only_success": 32,
+            "right_only_success": 11
+          },
+          "exact_inputs": {
+            "scenes": 100,
+            "left_successes": 64,
+            "right_successes": 43,
+            "difference": 0.21,
+            "bootstrap95": [
+              0.09,
+              0.33
+            ],
+            "left_only_success": 32,
+            "right_only_success": 11
+          }
+        },
+        "all23_minus_flowdagger": {
+          "physical_matched": {
+            "scenes": 100,
+            "left_successes": 67,
+            "right_successes": 43,
+            "difference": 0.24,
+            "bootstrap95": [
+              0.11,
+              0.37
+            ],
+            "left_only_success": 36,
+            "right_only_success": 12
+          },
+          "exact_inputs": {
+            "scenes": 91,
+            "left_successes": 62,
+            "right_successes": 41,
+            "difference": 0.23076923076923078,
+            "bootstrap95": [
+              0.0989010989010989,
+              0.3626373626373626
+            ],
+            "left_only_success": 31,
+            "right_only_success": 10
+          }
+        },
+        "preserve_prefix23_minus_legacy29": {
+          "physical_matched": {
+            "scenes": 100,
+            "left_successes": 64,
+            "right_successes": 74,
+            "difference": -0.1,
+            "bootstrap95": [
+              -0.23,
+              0.03
+            ],
+            "left_only_success": 18,
+            "right_only_success": 28
+          },
+          "exact_inputs": {
+            "scenes": 99,
+            "left_successes": 64,
+            "right_successes": 73,
+            "difference": -0.09090909090909091,
+            "bootstrap95": [
+              -0.2222222222222222,
+              0.04040404040404041
+            ],
+            "left_only_success": 18,
+            "right_only_success": 27
+          }
+        }
+      }
+    }
+  }
+}

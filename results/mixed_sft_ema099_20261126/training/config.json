@@ -1,0 +1,176 @@
+{
+  "base_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/pretrained/pi05_base",
+  "pretrained_source": "gs://openpi-assets/checkpoints/pi05_base/params",
+  "pretrained_verification": {
+    "source": "gs://openpi-assets/checkpoints/pi05_base/params",
+    "verified_against": "official GCS object sizes and CRC32C",
+    "files": [
+      {
+        "path": "_CHECKPOINT_METADATA",
+        "size": 258,
+        "crc32c": "3q5lUQ==",
+        "sha256": "7674d497b452e8336840e6d21eaa85725d68c53fc011a648121f2b29b1ce5a8a",
+        "generation": "1757354310086279"
+      },
+      {
+        "path": "_METADATA",
+        "size": 21402,
+        "crc32c": "frXw2w==",
+        "sha256": "250d0ad0f6540a5e4bdd70442d6864cef729724f2d23e2dd2cc669563a668d70",
+        "generation": "1757354310086139"
+      },
+      {
+        "path": "_sharding",
+        "size": 11420,
+        "crc32c": "4PKBJg==",
+        "sha256": "38efd4f20bfc656b138c3009fa6156b1199c29a3ccf020769e3726605f1c51ca",
+        "generation": "1757354310089508"
+      },
+      {
+        "path": "array_metadatas/process_0",
+        "size": 8856,
+        "crc32c": "CS/yRg==",
+        "sha256": "e040d148bdfcb5f8060b212ee63993eaf01fed05088dd89cf491f456fade0ceb",
+        "generation": "1757354310090622"
+      },
+      {
+        "path": "commit_success.txt",
+        "size": 0,
+        "crc32c": "AAAAAA==",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "generation": "1757354310089792"
+      },
+      {
+        "path": "d/1c4302d2d2000b5f3eb4fa1350fdef9a",
+        "size": 2132,
+        "crc32c": "SGdLxw==",
+        "sha256": "c5021863f3efdb49a332f4cae944de55651dcf8ce4e526a762ed053f195e5a34",
+        "generation": "1757354310119002"
+      },
+      {
+        "path": "manifest.ocdbt",
+        "size": 117,
+        "crc32c": "SGdLxw==",
+        "sha256": "78b6898ea1f8897a0225022b0ab799455cff0e15158a9ca349d8efbbe044aa55",
+        "generation": "1757354310086335"
+      },
+      {
+        "path": "ocdbt.process_0/d/0832cad6c37f82d4eedd897dcbb8da9d",
+        "size": 2240590484,
+        "crc32c": "4YAIHA==",
+        "sha256": "b2c08d8f1d83ef842fcb2be1518fb2309648380b61202515f9a0678cf28ce751",
+        "generation": "1757354310220587"
+      },
+      {
+        "path": "ocdbt.process_0/d/247d4b7c814d8b1a23fa8a20f36a88f7",
+        "size": 34945019,
+        "crc32c": "ceM1dg==",
+        "sha256": "c04c95d8b587705c36e45bfb74ffbca92f699e910cbb3da44bab99e8e37a5fed",
+        "generation": "1757354310092980"
+      },
+      {
+        "path": "ocdbt.process_0/d/35a545f74995e511808d4f94dfbef3b6",
+        "size": 70041571,
+        "crc32c": "Iq8YUA==",
+        "sha256": "a3fd9934c60f9bac41445d196a353a2ae8a7d9fafabee5496f24ed21fe11ab32",
+        "generation": "1757354310090576"
+      },
+      {
+        "path": "ocdbt.process_0/d/73bbae8a4deba6498bf07d96b215a574",
+        "size": 2935855,
+        "crc32c": "2IEHcA==",
+        "sha256": "ef0910f6e572ab84e8e6dd5f91bbc3d6fb35cd18d8c885fc524e7eb30c67d17f",
+        "generation": "1757354310087457"
+      },
+      {
+        "path": "ocdbt.process_0/d/7bc9d3296d23a6fb83a6b3778ac6e964",
+        "size": 2240315383,
+        "crc32c": "R6AiOQ==",
+        "sha256": "0be2d8e4bfb6c5bce4a05a442ce5bd6138ce4c036145d8fa792479198de105b8",
+        "generation": "1757354310232242"
+      },
+      {
+        "path": "ocdbt.process_0/d/7d78f38c5d8be1eea31406644dde9bd6",
+        "size": 133821,
+        "crc32c": "3ljcDg==",
+        "sha256": "4a84f8371fc9d951fb0448ed0c929d356d2cd4a81d13d0b82b251c59d3683151",
+        "generation": "1757354310097613"
+      },
+      {
+        "path": "ocdbt.process_0/d/828bee85475e37c61e1cc19e32d1c5ef",
+        "size": 929,
+        "crc32c": "SGdLxw==",
+        "sha256": "ae242dcb83de657ef72e779e435ae3d75cf991f15d996807b9566562a2a47a6f",
+        "generation": "1757354310090811"
+      },
+      {
+        "path": "ocdbt.process_0/d/8c5d7070ea57bdce2f0a19f95b8a21b4",
+        "size": 3077149148,
+        "crc32c": "gQSvJQ==",
+        "sha256": "75799900494cb9bdbd12acafd86858add78fb95946be564d28a8401a5baee764",
+        "generation": "1757354310234847"
+      },
+      {
+        "path": "ocdbt.process_0/d/b4349aaadb7dfa45c3a53fc67c04b8f6",
+        "size": 1120156687,
+        "crc32c": "FlwBrA==",
+        "sha256": "306be49ac582f312d901d3ec41a38bc06d582dfb1e6f2d0e8160b9f7d517e535",
+        "generation": "1757354310188883"
+      },
+      {
+        "path": "ocdbt.process_0/d/caf01a82962cbd4651563d2ac1063e0b",
+        "size": 27445152,
+        "crc32c": "Yosa6g==",
+        "sha256": "f2a18128db3a56347f223f53a4ae85c658a3cf5f6bc5f01af53f5871185c08f7",
+        "generation": "1757354310098105"
+      },
+      {
+        "path": "ocdbt.process_0/d/deefd3c43390a50472cbcd317b0fff58",
+        "size": 2393670849,
+        "crc32c": "JyiHIA==",
+        "sha256": "9dfb1737f7640313fd74bcd9a9b0c858abe0a088313bd2d2782f562cccb5f069",
+        "generation": "1757354310196805"
+      },
+      {
+        "path": "ocdbt.process_0/d/ec484cf8f02dcf59e1892180f0862e40",
+        "size": 1234292390,
+        "crc32c": "TP2sFA==",
+        "sha256": "6fc7cdad578faaa7fcd7c6805216396416e3daac637304c0d57454f62719663c",
+        "generation": "1757354310192419"
+      },
+      {
+        "path": "ocdbt.process_0/manifest.ocdbt",
+        "size": 458,
+        "crc32c": "SGdLxw==",
+        "sha256": "667bd6f7f89374732f6bfe10dd446218efa5cdc99eca2af1006ba40f95ee29d0",
+        "generation": "1757354310097331"
+      }
+    ]
+  },
+  "training_script_sha256": "177f26a0eb6d0c9e8d1d2d558aa1b6cc25d657299d67c861f62c5867fb05e771",
+  "steps": 10000,
+  "batch_size": 64,
+  "source_samples_per_batch": {
+    "original": 32,
+    "intervention": 32
+  },
+  "seed": 42,
+  "workers": 4,
+  "fsdp_devices": 8,
+  "trainable": "all model parameters",
+  "optimizer": "fresh AdamW",
+  "ema": true,
+  "ema_decay": 0.99,
+  "inference_parameters": "ema_params",
+  "warmup_steps": 1000,
+  "peak_lr": 2.5e-05,
+  "normalization_path": "/2025233210/lmx/RoboTwin/policy/pi05/checkpoints/pi05_robotwin_8gpu_bs64_10k_blocks_ranking_rgb/blocks_ranking_rgb_8gpu/10000/assets/blocks_ranking_rgb-aloha-agilex_clean_50-50",
+  "save_interval": 1000,
+  "data_mode": "original_plus_intervention",
+  "dataset_manifest_sha256": "5897bb22731d31b9500d8192fcaa80ae1bc5cb176c2879fa7618f5b56d936f27",
+  "recovery_selection_sha256": null,
+  "reference_dataset_manifest_sha256": "90c15fc8b38abec798e7912d28160a1b009e4b5a7140db6aa67395c816dfaf57",
+  "decay_steps": 10000,
+  "decay_lr": 2.5e-06,
+  "interpretation": "Explicit data selection; compare only runs with matched initialization, optimizer, schedule, preprocessing, and evaluation"
+}

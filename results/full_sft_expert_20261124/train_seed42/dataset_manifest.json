@@ -1,0 +1,1109 @@
+{
+  "stride": 10,
+  "horizon": 50,
+  "trajectories": [
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100002/trajectory.hdf5",
+      "sha256": "4145aeef959bd56cfa4d3e026410b6bfbb028c418f4ff9ce6f301f1bf3c1a455",
+      "length": 399,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100002",
+        "selected": {
+          "step": 48,
+          "time_s": 19.91600094595924,
+          "chunk": 0,
+          "chunk_offset": 48,
+          "action": [
+            -0.36093234547415565,
+            2.0669377831547324,
+            1.37600377155535,
+            -0.7376461451317877,
+            0.0033353668013542045,
+            0.729146931489135,
+            0.9536683193614484,
+            0.001791782326160207,
+            -0.007053479198664725,
+            0.0023520233323526384,
+            -0.0017047807492525102,
+            -0.0004888378941903387,
+            -0.003559922594524423,
+            0.9976364113267064
+          ]
+        },
+        "requested_intervene_s": 20.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 399,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 5985
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100003/trajectory.hdf5",
+      "sha256": "af4b0adea6638503b3e74e929ef5e4337eae7553e18ace8b16eb29c2a663806e",
+      "length": 419,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100003",
+        "selected": {
+          "step": 208,
+          "time_s": 69.86000331817195,
+          "chunk": 4,
+          "chunk_offset": 8,
+          "action": [
+            -0.26887104032051057,
+            2.338369889653549,
+            1.9658509559075665,
+            -1.1773470006023916,
+            0.004243667163624405,
+            0.9742568595857916,
+            0.9942737693349124,
+            0.005331771077639441,
+            -0.05445953414377706,
+            -0.019866264335104716,
+            0.0372556777020272,
+            0.0003020927003927476,
+            0.01146468603490991,
+            0.997976149785161
+          ]
+        },
+        "requested_intervene_s": 70.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 419,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6277
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100004/trajectory.hdf5",
+      "sha256": "d15e6f9c0fee7d069c0f5fc735af10b94ecb9cdaeebd47926818bd17c9a6a86f",
+      "length": 410,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100004",
+        "selected": {
+          "step": 19,
+          "time_s": 9.948000472504646,
+          "chunk": 0,
+          "chunk_offset": 19,
+          "action": [
+            -0.2780363674864654,
+            1.4898058192764991,
+            1.1719467578833316,
+            -0.854023663069067,
+            -0.0016919641765185886,
+            0.5759309325218831,
+            0.9895340573031307,
+            0.0023517876646115595,
+            -0.001383328574665832,
+            -0.004018974228895621,
+            0.004475282022544214,
+            0.00029678851984593635,
+            -0.003635348114581438,
+            0.9968748155542017
+          ]
+        },
+        "requested_intervene_s": 10.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 410,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6140
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100005/trajectory.hdf5",
+      "sha256": "0048989bab6a8d4514e4e590a7ff1f58e7b0dece76a56f7dce160db94a1cb31e",
+      "length": 422,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100005",
+        "selected": {
+          "step": 346,
+          "time_s": 109.84400521731004,
+          "chunk": 6,
+          "chunk_offset": 46,
+          "action": [
+            -0.5760771937973234,
+            2.275099623408644,
+            1.9290848595291739,
+            -1.2575712387939149,
+            -0.0020846001935540225,
+            0.09952937970972653,
+            0.9956455952099562,
+            0.017005841311265594,
+            -0.06507219263290977,
+            -0.007576535944599481,
+            0.023553606844469943,
+            -0.0009024186796541128,
+            -0.08586490627236931,
+            0.9952018673443794
+          ]
+        },
+        "requested_intervene_s": 110.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 422,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6327
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100006/trajectory.hdf5",
+      "sha256": "51e5fd97a851cc876f912a725dbf9bde1c61b9276f7361b1969cb9666a41cc49",
+      "length": 446,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100006",
+        "selected": {
+          "step": 19,
+          "time_s": 9.956000472884625,
+          "chunk": 0,
+          "chunk_offset": 19,
+          "action": [
+            -0.0018536809623882489,
+            0.0007496866995107678,
+            0.004454080738256314,
+            -0.0011048606979553455,
+            1.3199454702989e-05,
+            -0.005598196702893521,
+            0.9946276908758284,
+            0.3710314122547496,
+            1.5344310645509367,
+            1.2133535889302212,
+            -0.8546579971297781,
+            0.00019164622468881287,
+            -0.5244910756035086,
+            0.9965172588534952
+          ]
+        },
+        "requested_intervene_s": 10.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 446,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6677
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100008/trajectory.hdf5",
+      "sha256": "27ae7e7e12885ee9328e08399b4a13176dfd7c7e02d0775d5795f98464702381",
+      "length": 419,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100008",
+        "selected": {
+          "step": 42,
+          "time_s": 19.28000091575086,
+          "chunk": 0,
+          "chunk_offset": 42,
+          "action": [
+            -0.5281904253121226,
+            2.299858429251893,
+            1.812429567486859,
+            -1.0394071118993902,
+            0.003706394693788674,
+            -0.13962623769267135,
+            0.9939369509228468,
+            0.0008569731528056731,
+            0.012668380156164893,
+            -0.0035678493076927043,
+            -0.001982333915347967,
+            -9.6716635017563e-06,
+            -0.0029343206034192493,
+            0.9992688960365653
+          ]
+        },
+        "requested_intervene_s": 19.4,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 419,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6285
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100010/trajectory.hdf5",
+      "sha256": "cc8d46602851f527b39a4ae4c3e9f584c40e4a67bae6676f40c7da71c88dd8fb",
+      "length": 446,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100010",
+        "selected": {
+          "step": 43,
+          "time_s": 19.616000931710005,
+          "chunk": 0,
+          "chunk_offset": 43,
+          "action": [
+            -0.005855230302934666,
+            0.009675226937572237,
+            0.01390707323275336,
+            -0.010102248558544913,
+            -1.3097815995496975e-05,
+            -0.004553069198631965,
+            0.9991171132171155,
+            0.27537795292519257,
+            2.3092612094023295,
+            1.7420574231132568,
+            -0.9894267515707431,
+            0.007135277233476636,
+            -0.380645246905002,
+            0.9994162689900399
+          ]
+        },
+        "requested_intervene_s": 20.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 446,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6683
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100012/trajectory.hdf5",
+      "sha256": "e683a2004635a23a9c1e94ba1ad073cb04865b7e0a3a471c52ce5cb53918b289",
+      "length": 407,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100012",
+        "selected": {
+          "step": 167,
+          "time_s": 49.76000236347318,
+          "chunk": 3,
+          "chunk_offset": 17,
+          "action": [
+            -0.16818941579130164,
+            0.9816047259646808,
+            0.7991387917902915,
+            -0.5460160931065482,
+            0.000941553799755683,
+            -0.056395672063817126,
+            0.9981836518571378,
+            0.4862712454667335,
+            1.3113303186701455,
+            1.2362390911637384,
+            -0.7805015172850105,
+            0.16515460669137422,
+            0.4685416290802653,
+            0.9984757756816149
+          ]
+        },
+        "requested_intervene_s": 50.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 407,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6103
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100013/trajectory.hdf5",
+      "sha256": "75d86b4fa9fd4a3491e95dd4cbdda30c5156741be86499d8999c249fd59e675c",
+      "length": 421,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100013",
+        "selected": {
+          "step": 46,
+          "time_s": 19.94800094747916,
+          "chunk": 0,
+          "chunk_offset": 46,
+          "action": [
+            -0.0001733006434074813,
+            0.0037131665649526436,
+            0.008060143097050883,
+            -0.002998616552905009,
+            9.094638340063216e-05,
+            0.0010545872468505912,
+            1.0039844133982658,
+            0.45972147841872385,
+            2.2975980048756766,
+            1.6368104575283926,
+            -0.9168904595799966,
+            0.0047959333178294455,
+            -0.7834766397175612,
+            1.0040089656250477
+          ]
+        },
+        "requested_intervene_s": 20.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 421,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6315
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100015/trajectory.hdf5",
+      "sha256": "bf181703a3395a5c69b5663801ec2f9aad22528f312134afd0a5ebd85eceb951",
+      "length": 420,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100015",
+        "selected": {
+          "step": 49,
+          "time_s": 19.92400094633922,
+          "chunk": 0,
+          "chunk_offset": 49,
+          "action": [
+            -0.00018690696177969812,
+            -0.001706516768244779,
+            0.004876133922427303,
+            -0.0033761456943048884,
+            4.287296317662115e-05,
+            0.002069907193058329,
+            0.9979619071099163,
+            0.1439315525175883,
+            2.107351749374648,
+            1.3353970185533095,
+            -0.8023101010957618,
+            0.004489224335865669,
+            0.08969392940476162,
+            0.9892325178188682
+          ]
+        },
+        "requested_intervene_s": 20.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 420,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6290
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100016/trajectory.hdf5",
+      "sha256": "ec09e02a479837d3f0da6f2c0d99dc3018da479d62ea44fbc95ac8f254a14d13",
+      "length": 411,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100016",
+        "selected": {
+          "step": 181,
+          "time_s": 59.9920028494671,
+          "chunk": 3,
+          "chunk_offset": 31,
+          "action": [
+            0.04713026255375996,
+            -0.0251252104128441,
+            -0.04546043931552157,
+            0.046248318634861896,
+            -0.0011768571744772069,
+            0.01859508933509635,
+            1.0026059131314755,
+            0.17838424464036856,
+            2.0818960453719164,
+            1.5738534180711283,
+            -1.1559641483555765,
+            0.0018509724704863506,
+            -0.8755630398479949,
+            0.9986432314031125
+          ]
+        },
+        "requested_intervene_s": 60.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 411,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6163
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100018/trajectory.hdf5",
+      "sha256": "c16a596c177298f94d4336833870af8d4072ebfba3ec40ea5d15e0df4e9f6141",
+      "length": 411,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100018",
+        "selected": {
+          "step": 43,
+          "time_s": 19.588000930380076,
+          "chunk": 0,
+          "chunk_offset": 43,
+          "action": [
+            -0.10173663074227846,
+            2.387948057579247,
+            1.9825410291877892,
+            -1.1455906930031303,
+            0.0006781274825077913,
+            0.9857230489133875,
+            1.0056898396750689,
+            -0.0028247777273827327,
+            -0.027842312086879595,
+            -0.019199306075925668,
+            0.008750676351314102,
+            0.00017222002874497933,
+            -0.004932007601463062,
+            1.0009551930298806
+          ]
+        },
+        "requested_intervene_s": 20.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 411,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6159
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100019/trajectory.hdf5",
+      "sha256": "1191d45bf2054a60b95e5674976f0c5d8e18d183f56752d93a024339c9fe1b73",
+      "length": 424,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100019",
+        "selected": {
+          "step": 44,
+          "time_s": 19.972000948619097,
+          "chunk": 0,
+          "chunk_offset": 44,
+          "action": [
+            -0.4203923873408643,
+            2.3411185123660907,
+            1.8363099189845353,
+            -1.029342138188533,
+            0.0031094003084146463,
+            -0.46862732409146224,
+            1.0023829169358016,
+            -0.0037801240971704012,
+            -0.013557194835934094,
+            -0.01917885971980547,
+            0.01136047231444648,
+            0.00010976162416323487,
+            -0.007083725169740318,
+            1.000050812948227
+          ]
+        },
+        "requested_intervene_s": 20.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 424,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6347
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100020/trajectory.hdf5",
+      "sha256": "8ab18e34873b3b8bf2147dbc9aca93583f2a399eb22d386ac3cdd2c4a69cab81",
+      "length": 419,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100020",
+        "selected": {
+          "step": 19,
+          "time_s": 9.812000466044992,
+          "chunk": 0,
+          "chunk_offset": 19,
+          "action": [
+            -0.08800415251923355,
+            1.4787440684073268,
+            1.1487987567646185,
+            -0.8646028642313042,
+            -0.004121143890771298,
+            0.07690002830136855,
+            1.0008324318959714,
+            0.00022132858642002172,
+            -0.0030777970577076097,
+            -0.0019771663044354394,
+            0.003152050446086241,
+            0.0007006284815289088,
+            -0.004702315990422923,
+            0.9981196492077112
+          ]
+        },
+        "requested_intervene_s": 10.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 419,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6272
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100021/trajectory.hdf5",
+      "sha256": "7bea8da864a08007f0e64aba1169a74402dbb31388c60fa85e6cd89b81c6923a",
+      "length": 417,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100021",
+        "selected": {
+          "step": 44,
+          "time_s": 19.804000940639526,
+          "chunk": 0,
+          "chunk_offset": 44,
+          "action": [
+            -0.1274350478723526,
+            2.2848824759984874,
+            1.622562549127257,
+            -0.955242033946399,
+            0.0016993868383140612,
+            0.3750163750585238,
+            1.0019102269774676,
+            0.004366633328954516,
+            -0.0020046336851144986,
+            -0.012210132513684956,
+            0.009414666776595748,
+            -0.00013079678175610676,
+            -0.008914840117634881,
+            1.0012856946069002
+          ]
+        },
+        "requested_intervene_s": 20.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 417,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6248
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100022/trajectory.hdf5",
+      "sha256": "14ed2b99de8c574702cb956a658624172d3d25a6b3bf7deced93364f70ef9ba4",
+      "length": 403,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100022",
+        "selected": {
+          "step": 20,
+          "time_s": 9.876000469084829,
+          "chunk": 0,
+          "chunk_offset": 20,
+          "action": [
+            -0.00172467928566844,
+            0.005131617155639992,
+            0.005699886754761127,
+            -0.0032298921529567703,
+            2.6852194170562393e-06,
+            -0.002271256794968979,
+            0.9982146401045323,
+            0.23719591245137497,
+            1.4622995787165918,
+            1.1147316777571183,
+            -0.8516788752626919,
+            0.004561704348703274,
+            -0.19857186869957066,
+            1.0001301905357838
+          ]
+        },
+        "requested_intervene_s": 10.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 403,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6040
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100023/trajectory.hdf5",
+      "sha256": "37947630d8848ba37661bf38798b3f6563c7101fe44affab5882cda5d47d464d",
+      "length": 443,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100023",
+        "selected": {
+          "step": 185,
+          "time_s": 59.9120028456673,
+          "chunk": 3,
+          "chunk_offset": 35,
+          "action": [
+            -0.3835588914721716,
+            2.1026281949537355,
+            1.7095054300296673,
+            -1.1473907758417838,
+            0.0016567880881722674,
+            -0.10395657087665078,
+            1.0036592751717568,
+            -0.040041159346532185,
+            0.13145768663138258,
+            0.1458588100539524,
+            -0.04114209585129136,
+            0.0023473156420566327,
+            -0.07716130366530383,
+            0.9961029698229432
+          ]
+        },
+        "requested_intervene_s": 60.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 443,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6632
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100024/trajectory.hdf5",
+      "sha256": "91a5bef3116fb087fa6e7d4a6278d95fcce84dc04d77a4df05d3ffb2fb651ff2",
+      "length": 384,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100024",
+        "selected": {
+          "step": 122,
+          "time_s": 39.88000189419836,
+          "chunk": 2,
+          "chunk_offset": 22,
+          "action": [
+            -0.7265954559142752,
+            1.9870508656247532,
+            1.372416742573791,
+            -0.9372250396914659,
+            -0.02008423452990281,
+            -0.703191692825025,
+            0.00560085754904151,
+            -0.003894330961167529,
+            0.002713513846788812,
+            -0.017106330501521196,
+            0.010215946717500257,
+            -0.001711563989493993,
+            -0.015206708193305829,
+            1.0012209768440723
+          ]
+        },
+        "requested_intervene_s": 40.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 384,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 5756
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100025/trajectory.hdf5",
+      "sha256": "a85ef3f887c70ca08f515698aa847c9178d125585116fdc330e2dc417894a448",
+      "length": 426,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100025",
+        "selected": {
+          "step": 183,
+          "time_s": 59.92000284604728,
+          "chunk": 3,
+          "chunk_offset": 33,
+          "action": [
+            0.004763419654660317,
+            0.12750472339208807,
+            0.07942984670707576,
+            -0.10234774659324253,
+            -0.01308441557396971,
+            -0.10642646994200722,
+            1.0028502435436248,
+            0.40767163039012966,
+            1.9535757277049948,
+            1.4880244558068254,
+            -1.0924886925516897,
+            0.0013033981970072758,
+            -0.6587616261288824,
+            0.9973498296310902
+          ]
+        },
+        "requested_intervene_s": 60.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 426,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6388
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100026/trajectory.hdf5",
+      "sha256": "60e4e409172b9340e49a2ea0d524852614fa05c4aacc05669cf9ed88ad0c7881",
+      "length": 413,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100026",
+        "selected": {
+          "step": 44,
+          "time_s": 19.868000943679363,
+          "chunk": 0,
+          "chunk_offset": 44,
+          "action": [
+            -0.2801845295864488,
+            2.3282312877113096,
+            1.6749813849884976,
+            -0.9676724799342338,
+            0.0023495676775900434,
+            -0.07252142469098988,
+            1.0016338356478214,
+            -8.040317010312749e-05,
+            -0.0028817854828049327,
+            -0.009632586555993182,
+            0.008262129698863863,
+            0.00017186175873781795,
+            -0.006725792510547168,
+            1.0012819998543263
+          ]
+        },
+        "requested_intervene_s": 20.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 413,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6188
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100027/trajectory.hdf5",
+      "sha256": "b16dbeae1b8e7eb1e423138c5a6834f522a78a43d07b50cc9ac9ee4bed153531",
+      "length": 412,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100027",
+        "selected": {
+          "step": 164,
+          "time_s": 49.624002357013524,
+          "chunk": 3,
+          "chunk_offset": 14,
+          "action": [
+            -0.4441813246944295,
+            2.218380240469191,
+            1.8156101085315395,
+            -1.2254824085642562,
+            -0.0017200413048044996,
+            -0.41354908382012656,
+            0.9957414204057455,
+            -0.002477657051897498,
+            0.02210963727958219,
+            0.00990573904206379,
+            -0.004058572915663472,
+            -0.004833782699096303,
+            -0.009258331583075097,
+            0.9997039233557582
+          ]
+        },
+        "requested_intervene_s": 50.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 412,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6176
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100030/trajectory.hdf5",
+      "sha256": "acde08da2d69903b5c85d99f4e48b985bcd73f9fb72588b7b8784825ceb0f7ea",
+      "length": 454,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100030",
+        "selected": {
+          "step": 40,
+          "time_s": 17.980000854004174,
+          "chunk": 0,
+          "chunk_offset": 40,
+          "action": [
+            -0.0019286018293750429,
+            0.003034714434966348,
+            0.005565704184040063,
+            -0.005618699994976328,
+            6.332509788836704e-05,
+            -0.0005779244896476632,
+            0.999787114881456,
+            0.3616204253571274,
+            2.275082980578481,
+            1.7762678746474174,
+            -1.0784338055277585,
+            0.0067469324496033795,
+            -0.8431327502252248,
+            0.9968928125748039
+          ]
+        },
+        "requested_intervene_s": 18.4,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 454,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6809
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100031/trajectory.hdf5",
+      "sha256": "26c2f77d0e1d28f9f5717b1b763b022a0cc69d61dbe6f9f229e7656e38336916",
+      "length": 412,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100031",
+        "selected": {
+          "step": 179,
+          "time_s": 59.884002844337374,
+          "chunk": 3,
+          "chunk_offset": 29,
+          "action": [
+            -0.3041716340441063,
+            1.8336816420628752,
+            1.4221762594173266,
+            -1.0366327268604114,
+            0.002277175098496058,
+            0.6120996249317052,
+            1.0038629633055927,
+            0.10272286986432111,
+            0.2507908217441681,
+            0.250111347704455,
+            -0.1597367386399513,
+            0.0681462217884311,
+            0.04041403891896189,
+            1.0003278002057077
+          ]
+        },
+        "requested_intervene_s": 60.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 412,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6179
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100034/trajectory.hdf5",
+      "sha256": "0c4d07384659699e011657c967c68bce90258735cc39a5f33f757b3dd0ffc113",
+      "length": 445,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100034",
+        "selected": {
+          "step": 190,
+          "time_s": 59.58800283027813,
+          "chunk": 3,
+          "chunk_offset": 40,
+          "action": [
+            0.03857079367500449,
+            -0.06806107575696752,
+            -0.05510761498362027,
+            0.041924041214301155,
+            -0.0015549598522463653,
+            -0.01927707366426945,
+            0.9966876346213818,
+            0.2401541773836676,
+            2.00240767212473,
+            1.4261893361508993,
+            -0.9812648435091189,
+            0.0015654888451953758,
+            -0.15470528109883142,
+            0.9975556035123468
+          ]
+        },
+        "requested_intervene_s": 60.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 445,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6665
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100035/trajectory.hdf5",
+      "sha256": "8a85a431f2885c7eb4a2a6fe3efe7be587d8e3d96ecc769bc4262447651feb2a",
+      "length": 431,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100035",
+        "selected": {
+          "step": 19,
+          "time_s": 9.880000469274819,
+          "chunk": 0,
+          "chunk_offset": 19,
+          "action": [
+            -0.0025170320410080604,
+            0.0038691961299282675,
+            0.004369651255555382,
+            -0.003952319645642577,
+            3.0902121836220986e-06,
+            -0.006314235615847763,
+            1.0008859462155104,
+            0.313464092026381,
+            1.5373923867917711,
+            1.2642632755538217,
+            -0.8626974007138024,
+            0.002713041063697033,
+            -0.5258915997409606,
+            1.0007044265971183
+          ]
+        },
+        "requested_intervene_s": 10.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 431,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6464
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100036/trajectory.hdf5",
+      "sha256": "54f8006a817edf1e27a5ef8fd43e9e83e7ab128b57ca33f2a77e8d14f480493d",
+      "length": 439,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100036",
+        "selected": {
+          "step": 178,
+          "time_s": 59.50800282647833,
+          "chunk": 3,
+          "chunk_offset": 28,
+          "action": [
+            -0.24120539100984206,
+            1.6423271411002944,
+            1.210924736853056,
+            -0.9241763336115489,
+            0.0008880605109208226,
+            0.6205291465675158,
+            1.0003852476489545,
+            0.17233591254299496,
+            0.45261645659683536,
+            0.445349790430011,
+            -0.3117246825146178,
+            0.11311492329172244,
+            0.14528928718242784,
+            1.0001340044739246
+          ]
+        },
+        "requested_intervene_s": 60.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 439,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6575
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100039/trajectory.hdf5",
+      "sha256": "1023c8da529bc25a80d38c4415a0b7aafd8af9500388bcf346c434e664b42886",
+      "length": 429,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100039",
+        "selected": {
+          "step": 44,
+          "time_s": 19.796000940259546,
+          "chunk": 0,
+          "chunk_offset": 44,
+          "action": [
+            -0.37137123349170986,
+            2.3310917495974115,
+            1.6989838577022234,
+            -0.9832135112410347,
+            0.001958882059332097,
+            0.25833775748199694,
+            1.00143574923563,
+            5.794785408211843e-05,
+            -0.006191286179058952,
+            -0.008960466977152125,
+            0.004488482210866174,
+            1.684031702817168e-05,
+            -0.00810841707103005,
+            1.0002959776593447
+          ]
+        },
+        "requested_intervene_s": 20.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 429,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6434
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100044/trajectory.hdf5",
+      "sha256": "d40d50b356c80a42e78861a3e5bc392c741c7a4ea3bddd5eac77586bbe14c4b4",
+      "length": 404,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100044",
+        "selected": {
+          "step": 177,
+          "time_s": 59.93200284661725,
+          "chunk": 3,
+          "chunk_offset": 27,
+          "action": [
+            -0.33375667491701727,
+            1.9464783914270498,
+            1.577950827354745,
+            -1.0860875816558435,
+            0.0014904238823652202,
+            -0.045120946374155424,
+            0.9994371860570312,
+            0.08975087114329805,
+            0.37152183684740026,
+            0.33059055542804816,
+            -0.19750099546244804,
+            -0.030929240692566508,
+            -0.09483489739770956,
+            1.0008239697207213
+          ]
+        },
+        "requested_intervene_s": 60.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 404,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 6057
+      }
+    },
+    {
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/recovery_100048/trajectory.hdf5",
+      "sha256": "48a4fc51b6bc8eeddf5b9c12ea422a8a48ec9ee1752de467d207fc2947227a77",
+      "length": 396,
+      "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+      "metadata": {
+        "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100048",
+        "selected": {
+          "step": 179,
+          "time_s": 59.58800283027813,
+          "chunk": 3,
+          "chunk_offset": 29,
+          "action": [
+            -0.2901441122310463,
+            2.131479715641214,
+            1.7927321057626593,
+            -1.195016017298085,
+            0.003062317560757581,
+            0.7247699085280523,
+            1.0039517565529348,
+            0.01605879289362666,
+            0.08778448872011779,
+            0.0823547033174794,
+            -0.03338158861760632,
+            0.016861622571875845,
+            -0.0024350681166026567,
+            0.9986099786299467
+          ]
+        },
+        "requested_intervene_s": 60.0,
+        "state_restore_error": 0.0,
+        "expert": "robotwin_scripted_recovery",
+        "success": true,
+        "samples": 396,
+        "state_timing": "pre-command drive state and pre-transition RGB",
+        "physics_steps": 5931
+      }
+    }
+  ],
+  "samples": 1089
+}

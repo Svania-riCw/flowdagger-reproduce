@@ -1,0 +1,65 @@
+{
+  "protocol": "mixed_sft_ema099_ablation_v1",
+  "hostname": "28nhs804udlqq-0",
+  "reference_output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/pretrained_mixed_sft_20261124",
+  "reference_config_sha256": "aa39c3637438751774bebfad32b5647740afa8a8f723ec5ded43119a8c16aa09",
+  "reference_dataset_manifest": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/pretrained_mixed_sft_20261124/train_seed42/dataset_manifest.json",
+  "reference_dataset_manifest_sha256": "90c15fc8b38abec798e7912d28160a1b009e4b5a7140db6aa67395c816dfaf57",
+  "changed_variable": "ema_decay: None -> 0.99; inference uses the EMA weights saved under params/",
+  "training": {
+    "initialization": "/2025233210/lmx/paper_reproduction_2607_08877/pretrained/pi05_base",
+    "ema_decay": 0.99,
+    "steps": 10000,
+    "global_batch": 64,
+    "original_per_batch": 32,
+    "intervention_per_batch": 32,
+    "seed": 42,
+    "fsdp_devices": 8,
+    "trainable": "all model parameters",
+    "optimizer": "fresh AdamW",
+    "warmup_steps": 1000,
+    "peak_lr": 2.5e-05,
+    "decay_steps": 10000,
+    "decay_lr": 2.5e-06,
+    "save_interval": 1000,
+    "data": "identical original50 + legacy all29 trajectories and order, no preserved-prefix data",
+    "sampling": "same replacement sampler and seed; 50-action chunks, stride 1"
+  },
+  "evaluation": {
+    "old50": [
+      200025,
+      200074
+    ],
+    "new100": [
+      300000,
+      300099
+    ],
+    "policy_seed": 42,
+    "xla_flags": "--xla_gpu_autotune_level=0",
+    "max_actions": 1200,
+    "max_time_s": 500,
+    "expert_intervention": false,
+    "gpu_assignment": "scene index modulo 8",
+    "checkpoint": "9999, fixed in advance; no best-checkpoint selection"
+  },
+  "total_training_steps": 10000,
+  "total_evaluation_episodes": 150,
+  "source_scripts_sha256": {
+    "/2025233210/lmx/paper_reproduction_2607_08877/robotwin_flowdagger/train_pretrained_mixed_sft.py": "177f26a0eb6d0c9e8d1d2d558aa1b6cc25d657299d67c861f62c5867fb05e771",
+    "/2025233210/lmx/paper_reproduction_2607_08877/robotwin_flowdagger/evaluate_sft_checkpoint.py": "85c58dd6c878bb024aa05de749321f78e53d198a0d67f61b91956447649f6822",
+    "/2025233210/lmx/paper_reproduction_2607_08877/robotwin_flowdagger/evaluate_mixed_new100.py": "db0b30e9ba4ae6e5789471f81610e203c88664f78390ff6cb7c1a991252fb411",
+    "/2025233210/lmx/paper_reproduction_2607_08877/robotwin_flowdagger/model_server.py": "270c1fc243725bcbc550453b72005e9c76473d87bd863bb48a5d69ff5d812e76",
+    "/2025233210/lmx/paper_reproduction_2607_08877/robotwin_flowdagger/collect.py": "90dd9799903a00dcb20c588385a29650bad26cad2bffe8b15fe585c5dd9509fd",
+    "/2025233210/lmx/paper_reproduction_2607_08877/robotwin_flowdagger/run_prefix_sft_experiments.py": "3fca82fa599b6a32cb5fff1725de299511159d88daf7198284d92bcc9607e589",
+    "/2025233210/lmx/paper_reproduction_2607_08877/robotwin_flowdagger/run_ema_mixed_sft.py": "3e4e52f6d20865cfc3eff2f120f6b78c5849cbe45ad41348360a2ccfd94477d7",
+    "/2025233210/lmx/paper_reproduction_2607_08877/robotwin_flowdagger/analyze_ema_sft.py": "543044fa92c9c93c1fb9f89219afd472b2a042b6e8432809d91070de548e34a0",
+    "/2025233210/lmx/paper_reproduction_2607_08877/robotwin_flowdagger/analyze_prefix_sft.py": "53ed9805cfdc8b2b4db8cb09c3c7d2e0ae5431f3fdae8ddf800af0087a2db755",
+    "/2025233210/lmx/RoboTwin/XPolicyLab/policy/Pi_05/openpi/scripts/train.py": "629089c7c1cb0ba7101aa44eea4a01d700a2de97df12d48c5548e37b5912f9f6",
+    "/2025233210/lmx/RoboTwin/XPolicyLab/policy/Pi_05/openpi/src/openpi/training/checkpoints.py": "3cc32682ec3609e9075dabd991488edb9d7f6c045443f58963d733f99c468dbd"
+  },
+  "caveats": [
+    "one training seed; isolates EMA for this mixed-SFT recipe",
+    "historical original-only EMA baseline also has a different learning-rate schedule",
+    "physical inputs must match; exact-image cohorts and visual drift reported separately"
+  ]
+}

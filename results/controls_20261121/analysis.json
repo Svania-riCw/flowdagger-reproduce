@@ -1,0 +1,239 @@
+{
+  "complete": true,
+  "evaluation_completed": 1600,
+  "evaluation_planned": 1600,
+  "recoveries_completed": 128,
+  "outcomes": {
+    "baseline/noise42": {
+      "head": "baseline",
+      "noise_seed": 42,
+      "episodes": 100,
+      "successes": 31,
+      "successes_with_tighter_geometry": 14
+    },
+    "baseline/noise43": {
+      "head": "baseline",
+      "noise_seed": 43,
+      "episodes": 100,
+      "successes": 29,
+      "successes_with_tighter_geometry": 16
+    },
+    "baseline/noise44": {
+      "head": "baseline",
+      "noise_seed": 44,
+      "episodes": 100,
+      "successes": 26,
+      "successes_with_tighter_geometry": 12
+    },
+    "original_latent048/noise42": {
+      "head": "original_latent048",
+      "noise_seed": 42,
+      "episodes": 100,
+      "successes": 43,
+      "successes_with_tighter_geometry": 24
+    },
+    "reset_s42/noise42": {
+      "head": "reset_s42",
+      "noise_seed": 42,
+      "episodes": 100,
+      "successes": 47,
+      "successes_with_tighter_geometry": 22
+    },
+    "reset_s43/noise42": {
+      "head": "reset_s43",
+      "noise_seed": 42,
+      "episodes": 100,
+      "successes": 40,
+      "successes_with_tighter_geometry": 17
+    },
+    "reset_s44/noise42": {
+      "head": "reset_s44",
+      "noise_seed": 42,
+      "episodes": 100,
+      "successes": 41,
+      "successes_with_tighter_geometry": 23
+    },
+    "warm_s42/noise42": {
+      "head": "warm_s42",
+      "noise_seed": 42,
+      "episodes": 100,
+      "successes": 33,
+      "successes_with_tighter_geometry": 16
+    },
+    "warm_s43/noise42": {
+      "head": "warm_s43",
+      "noise_seed": 42,
+      "episodes": 100,
+      "successes": 33,
+      "successes_with_tighter_geometry": 18
+    },
+    "warm_s44/noise42": {
+      "head": "warm_s44",
+      "noise_seed": 42,
+      "episodes": 100,
+      "successes": 35,
+      "successes_with_tighter_geometry": 17
+    },
+    "expert_all_s42/noise42": {
+      "head": "expert_all_s42",
+      "noise_seed": 42,
+      "episodes": 100,
+      "successes": 40,
+      "successes_with_tighter_geometry": 25
+    },
+    "expert_all_s43/noise42": {
+      "head": "expert_all_s43",
+      "noise_seed": 42,
+      "episodes": 100,
+      "successes": 38,
+      "successes_with_tighter_geometry": 22
+    },
+    "expert_all_s44/noise42": {
+      "head": "expert_all_s44",
+      "noise_seed": 42,
+      "episodes": 100,
+      "successes": 39,
+      "successes_with_tighter_geometry": 20
+    },
+    "expert_preserve_prefix_s42/noise42": {
+      "head": "expert_preserve_prefix_s42",
+      "noise_seed": 42,
+      "episodes": 100,
+      "successes": 38,
+      "successes_with_tighter_geometry": 20
+    },
+    "expert_preserve_prefix_s43/noise42": {
+      "head": "expert_preserve_prefix_s43",
+      "noise_seed": 42,
+      "episodes": 100,
+      "successes": 37,
+      "successes_with_tighter_geometry": 19
+    },
+    "expert_preserve_prefix_s44/noise42": {
+      "head": "expert_preserve_prefix_s44",
+      "noise_seed": 42,
+      "episodes": 100,
+      "successes": 43,
+      "successes_with_tighter_geometry": 27
+    }
+  },
+  "expert_recoveries": {
+    "all/first_failure": {
+      "attempts": 32,
+      "successes": 29,
+      "mean_samples": 410.625,
+      "preserved_prefix_counts": {
+        "0": 32,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      }
+    },
+    "preserve_prefix/first_failure": {
+      "attempts": 32,
+      "successes": 25,
+      "mean_samples": 304.8125,
+      "preserved_prefix_counts": {
+        "0": 11,
+        "1": 20,
+        "2": 1,
+        "3": 0
+      }
+    },
+    "preserve_prefix/failure_plus_10s": {
+      "attempts": 32,
+      "successes": 26,
+      "mean_samples": 300.21875,
+      "preserved_prefix_counts": {
+        "0": 12,
+        "1": 19,
+        "2": 1,
+        "3": 0
+      }
+    },
+    "preserve_prefix/uniform_time_seed20261121": {
+      "attempts": 32,
+      "successes": 22,
+      "mean_samples": 250.21875,
+      "preserved_prefix_counts": {
+        "0": 10,
+        "1": 18,
+        "2": 4,
+        "3": 0
+      }
+    }
+  },
+  "errors": [],
+  "contrasts": {
+    "C01_original_head_minus_noise_averaged_baseline": {
+      "complete_scenes": 100,
+      "left": [
+        "original_latent048"
+      ],
+      "right": [
+        "baseline"
+      ],
+      "right_noise_seeds": [
+        42,
+        43,
+        44
+      ],
+      "mean_success_difference": 0.14333333333333334,
+      "scene_bootstrap_95": [
+        0.04333333333333335,
+        0.2466666666666667
+      ],
+      "note": "Scene-cluster bootstrap, fixed training seeds averaged; not a population training-seed confidence interval."
+    },
+    "C03_warm_minus_reset": {
+      "complete_scenes": 100,
+      "left": [
+        "warm_s42",
+        "warm_s43",
+        "warm_s44"
+      ],
+      "right": [
+        "reset_s42",
+        "reset_s43",
+        "reset_s44"
+      ],
+      "right_noise_seeds": [
+        42
+      ],
+      "mean_success_difference": -0.09000000000000002,
+      "scene_bootstrap_95": [
+        -0.16000000000000003,
+        -0.02
+      ],
+      "note": "Scene-cluster bootstrap, fixed training seeds averaged; not a population training-seed confidence interval."
+    },
+    "C04_preserve_minus_all": {
+      "complete_scenes": 100,
+      "left": [
+        "expert_preserve_prefix_s42",
+        "expert_preserve_prefix_s43",
+        "expert_preserve_prefix_s44"
+      ],
+      "right": [
+        "expert_all_s42",
+        "expert_all_s43",
+        "expert_all_s44"
+      ],
+      "right_noise_seeds": [
+        42
+      ],
+      "mean_success_difference": 0.0033333333333333314,
+      "scene_bootstrap_95": [
+        -0.05666666666666668,
+        0.06333333333333332
+      ],
+      "note": "Scene-cluster bootstrap, fixed training seeds averaged; not a population training-seed confidence interval."
+    }
+  },
+  "interpretations": {
+    "C01_original_head_minus_noise_averaged_baseline": "在预定场景和所用训练种子内，左组优于右组；不外推到全部训练种子或其它任务。",
+    "C03_warm_minus_reset": "在预定场景和所用训练种子内，左组低于右组；不外推到全部训练种子或其它任务。",
+    "C04_preserve_minus_all": "场景bootstrap区间包含0，当前对照不足以支持稳定的方向性差异。"
+  },
+  "updated_beijing": "2026年11月23日 22:01 北京时间"
+}

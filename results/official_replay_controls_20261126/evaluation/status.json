@@ -1,0 +1,35 @@
+{
+  "stage": "complete",
+  "updated_beijing": "2026-11-29 19:41:42",
+  "completed": 450,
+  "planned": 450,
+  "successes": 174,
+  "active": {},
+  "errors": {},
+  "groups": {
+    "42/old50": {
+      "completed": 50,
+      "successes": 18
+    },
+    "42/new100": {
+      "completed": 100,
+      "successes": 42
+    },
+    "43/old50": {
+      "completed": 50,
+      "successes": 14
+    },
+    "43/new100": {
+      "completed": 100,
+      "successes": 40
+    },
+    "44/old50": {
+      "completed": 50,
+      "successes": 20
+    },
+    "44/new100": {
+      "completed": 100,
+      "successes": 40
+    }
+  }
+}

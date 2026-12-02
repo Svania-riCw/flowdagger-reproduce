@@ -1,0 +1,3714 @@
+{
+  "created_utc": "2026-11-22 15:27:53 UTC",
+  "objective": "Same historical scenes: isolate compiler-protocol effects and audit original live-service repeatability.",
+  "seeds": [
+    200025,
+    200026,
+    200027,
+    200028,
+    200029,
+    200030,
+    200031,
+    200032,
+    200033,
+    200034,
+    200035,
+    200036,
+    200037,
+    200038,
+    200039,
+    200040,
+    200041,
+    200042,
+    200043,
+    200044,
+    200045,
+    200046,
+    200047,
+    200048,
+    200049,
+    200050,
+    200051,
+    200052,
+    200053,
+    200054,
+    200055,
+    200056,
+    200057,
+    200058,
+    200059,
+    200060,
+    200061,
+    200062,
+    200063,
+    200064,
+    200065,
+    200066,
+    200067,
+    200068,
+    200069,
+    200070,
+    200071,
+    200072,
+    200073,
+    200074
+  ],
+  "policy_seed": 42,
+  "latent": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+  "latent_sha256": "da6144a7956f41da151e8cf9bfd49290566e47c0be9722f3cfee2fc2f07ca2b6",
+  "base_checkpoint": "/2025233210/lmx/RoboTwin/policy/pi05/checkpoints/pi05_robotwin_8gpu_bs64_10k_blocks_ranking_rgb/blocks_ranking_rgb_8gpu/10000",
+  "prompt": "Place the red, green, and blue blocks in a row from left to right.",
+  "max_actions": 1200,
+  "max_time_s": 500,
+  "wait_for_status": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/status.json",
+  "workers": {
+    "worker1": {
+      "name": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/2025233210/lmx/paper_reproduction_2607_08877/parallel_runtime/model1.sock"
+    },
+    "worker2": {
+      "name": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/2025233210/lmx/paper_reproduction_2607_08877/model.sock"
+    },
+    "worker3": {
+      "name": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/2025233210/lmx/paper_reproduction_2607_08877/parallel_runtime/model3.sock"
+    }
+  },
+  "services": {
+    "/tmp/fd_sealab3_20261122_fixed0.sock": {
+      "socket": "/tmp/fd_sealab3_20261122_fixed0.sock",
+      "process": {
+        "pid": 1809789,
+        "start_ticks": "565608179",
+        "gpu": "0",
+        "xla_flags": "--xla_gpu_autotune_level=0"
+      },
+      "ping": null
+    },
+    "/tmp/fd_sealab3_20261122_fixed1.sock": {
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock",
+      "process": {
+        "pid": 1809792,
+        "start_ticks": "565608179",
+        "gpu": "1",
+        "xla_flags": "--xla_gpu_autotune_level=0"
+      },
+      "ping": null
+    },
+    "/tmp/fd_sealab3_20261122_fixed2.sock": {
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock",
+      "process": {
+        "pid": 1809795,
+        "start_ticks": "565608179",
+        "gpu": "2",
+        "xla_flags": "--xla_gpu_autotune_level=0"
+      },
+      "ping": null
+    },
+    "/tmp/fd_sealab3_20261122_fixed3.sock": {
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock",
+      "process": {
+        "pid": 1809797,
+        "start_ticks": "565608179",
+        "gpu": "3",
+        "xla_flags": "--xla_gpu_autotune_level=0"
+      },
+      "ping": null
+    },
+    "/tmp/fd_sealab3_20261122_fixed4.sock": {
+      "socket": "/tmp/fd_sealab3_20261122_fixed4.sock",
+      "process": {
+        "pid": 1809800,
+        "start_ticks": "565608179",
+        "gpu": "4",
+        "xla_flags": "--xla_gpu_autotune_level=0"
+      },
+      "ping": null
+    },
+    "/tmp/fd_sealab3_20261122_fixed5.sock": {
+      "socket": "/tmp/fd_sealab3_20261122_fixed5.sock",
+      "process": {
+        "pid": 1809804,
+        "start_ticks": "565608180",
+        "gpu": "5",
+        "xla_flags": "--xla_gpu_autotune_level=0"
+      },
+      "ping": null
+    },
+    "/tmp/fd_sealab3_20261122_fixed6.sock": {
+      "socket": "/tmp/fd_sealab3_20261122_fixed6.sock",
+      "process": {
+        "pid": 1809807,
+        "start_ticks": "565608180",
+        "gpu": "6",
+        "xla_flags": "--xla_gpu_autotune_level=0"
+      },
+      "ping": null
+    },
+    "/tmp/fd_sealab3_20261122_fixed7.sock": {
+      "socket": "/tmp/fd_sealab3_20261122_fixed7.sock",
+      "process": {
+        "pid": 1809812,
+        "start_ticks": "565608180",
+        "gpu": "7",
+        "xla_flags": "--xla_gpu_autotune_level=0"
+      },
+      "ping": null
+    },
+    "/tmp/fd_sealab3_20261122_legacy1.sock": {
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock",
+      "process": {
+        "pid": 1809809,
+        "start_ticks": "565608180",
+        "gpu": "1",
+        "xla_flags": ""
+      },
+      "ping": null
+    },
+    "/tmp/fd_sealab3_20261122_legacy2.sock": {
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock",
+      "process": {
+        "pid": 1809814,
+        "start_ticks": "565608180",
+        "gpu": "2",
+        "xla_flags": ""
+      },
+      "ping": null
+    },
+    "/tmp/fd_sealab3_20261122_legacy3.sock": {
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock",
+      "process": {
+        "pid": 1809816,
+        "start_ticks": "565608180",
+        "gpu": "3",
+        "xla_flags": ""
+      },
+      "ping": null
+    }
+  },
+  "historical": {
+    "200025": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200025,
+        "success": true,
+        "steps": 417,
+        "sim_time_s": 111.18800528114662,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200025",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200025,
+        "success": true,
+        "steps": 547,
+        "sim_time_s": 146.72400696901605,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200025",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200026": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200026,
+        "success": true,
+        "steps": 410,
+        "sim_time_s": 111.02400527335703,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200026",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200026,
+        "success": true,
+        "steps": 453,
+        "sim_time_s": 122.15200580190867,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200026",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200027": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200027,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 300.0280142505653,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200027",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200027,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 290.56801380123943,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200027",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200028": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200028,
+        "success": true,
+        "steps": 413,
+        "sim_time_s": 114.8040054528974,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200028",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200028,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 319.768015188165,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200028",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200029": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200029,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 305.70401452016085,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200029",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200029,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 350.79201666172594,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200029",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200030": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200030,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 311.47201479412615,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200030",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200030,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 272.2560129314661,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200030",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200031": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200031,
+        "success": true,
+        "steps": 747,
+        "sim_time_s": 195.02000926295295,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200031",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200031,
+        "success": true,
+        "steps": 454,
+        "sim_time_s": 132.6920063025318,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200031",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200032": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200032,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 204.5760097168386,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200032",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200032,
+        "success": true,
+        "steps": 755,
+        "sim_time_s": 194.08800921868533,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200032",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200033": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200033,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 314.84801495447755,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200033",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200033,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 319.08801515586674,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200033",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200034": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200034,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 256.6840121918358,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200034",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200034,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 266.94001267896965,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200034",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200035": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200035,
+        "success": true,
+        "steps": 434,
+        "sim_time_s": 125.74400597251952,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200035",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200035,
+        "success": true,
+        "steps": 526,
+        "sim_time_s": 144.84000687953085,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200035",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200036": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200036,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 316.624015038833,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200036",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200036,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 310.92401476809755,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200036",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200037": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200037,
+        "success": true,
+        "steps": 433,
+        "sim_time_s": 120.55200572591275,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200037",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200037,
+        "success": true,
+        "steps": 454,
+        "sim_time_s": 123.49200586555526,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200037",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200038": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200038,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 326.58001551171765,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200038",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200038,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 324.62401541881263,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200038",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200039": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200039,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 332.2800157824531,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200039",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200039,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 320.2360152103938,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200039",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200040": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200040,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 337.3600160237402,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200040",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200040,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 334.6400158945471,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200040",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200041": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200041,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 328.94001562381163,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200041",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200041,
+        "success": true,
+        "steps": 508,
+        "sim_time_s": 135.62000644160435,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200041",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200042": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200042,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 330.4400156950578,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200042",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200042,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 313.9160149102099,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200042",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200043": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200043,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 297.42001412669197,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200043",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200043,
+        "success": true,
+        "steps": 458,
+        "sim_time_s": 125.33200595295057,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200043",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200044": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200044,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 329.6600156580098,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200044",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200044,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 302.65201437519863,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200044",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200045": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200045,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 310.7080147578381,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200045",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200045,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 376.3000178732909,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200045",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200046": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200046,
+        "success": true,
+        "steps": 605,
+        "sim_time_s": 177.68400843953714,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200046",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200046,
+        "success": true,
+        "steps": 1006,
+        "sim_time_s": 270.0680128275417,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200046",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200047": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200047,
+        "success": true,
+        "steps": 416,
+        "sim_time_s": 110.54400525055826,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200047",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200047,
+        "success": true,
+        "steps": 432,
+        "sim_time_s": 113.4280053875409,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200047",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200048": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200048,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 236.13201121566817,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200048",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200048,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 313.0200148676522,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200048",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200049": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200049,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 323.7640153779648,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/flowdagger_200049",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200049,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 278.4520132257603,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/frozen_200049",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/heldout_evaluation/results.jsonl"
+      }
+    },
+    "200050": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200050,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 242.11601149989292,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200050",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200050,
+        "success": true,
+        "steps": 564,
+        "sim_time_s": 153.2160072773695,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200050",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200051": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200051,
+        "success": true,
+        "steps": 1006,
+        "sim_time_s": 279.77601328864694,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200051",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200051,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 304.5880144671537,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200051",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200052": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200052,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 218.10401035938412,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200052",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200052,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 241.17201145505533,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200052",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200053": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200053,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 306.7440145695582,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200053",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200053,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 339.91601614514366,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200053",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200054": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200054,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 325.272015449591,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200054",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200054,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 320.13601520564407,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200054",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200055": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200055,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 402.89601913653314,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200055",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200055,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 327.31601554667577,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200055",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200056": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200056,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 319.1720151598565,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200056",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200056,
+        "success": true,
+        "steps": 408,
+        "sim_time_s": 110.85600526537746,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200056",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200057": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200057,
+        "success": true,
+        "steps": 436,
+        "sim_time_s": 123.99600588949397,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200057",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200057,
+        "success": true,
+        "steps": 448,
+        "sim_time_s": 122.55200582090765,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200057",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200058": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200058,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 228.0720108328387,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200058",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200058,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 212.23201008047909,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200058",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200059": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200059,
+        "success": true,
+        "steps": 402,
+        "sim_time_s": 109.74800521275029,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200059",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200059,
+        "success": true,
+        "steps": 756,
+        "sim_time_s": 188.0200089304708,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200059",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200060": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200060,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 314.72801494877785,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200060",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200060,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 309.04001467861235,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200060",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200061": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200061,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 257.20401221653447,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200061",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200061,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 295.9880140586756,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200061",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200062": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200062,
+        "success": true,
+        "steps": 559,
+        "sim_time_s": 168.43200800009072,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200062",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200062,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 339.0720161050558,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200062",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200063": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200063,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 228.67201086133718,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200063",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200063,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 329.5040156506002,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200063",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200064": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200064,
+        "success": true,
+        "steps": 680,
+        "sim_time_s": 186.78800887195393,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200064",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200064,
+        "success": true,
+        "steps": 457,
+        "sim_time_s": 129.8360061668791,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200064",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200065": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200065,
+        "success": true,
+        "steps": 438,
+        "sim_time_s": 125.9080059803091,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200065",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200065,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 319.5040151756257,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200065",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200066": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200066,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 298.67601418634877,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200066",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200066,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 296.1880140681751,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200066",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200067": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200067,
+        "success": true,
+        "steps": 651,
+        "sim_time_s": 168.60800800845027,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200067",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200067,
+        "success": true,
+        "steps": 656,
+        "sim_time_s": 173.32800823263824,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200067",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200068": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200068,
+        "success": true,
+        "steps": 482,
+        "sim_time_s": 147.11600698763505,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200068",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200068,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 313.31201488152146,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200068",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200069": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200069,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 333.25201582862064,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200069",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200069,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 320.96001524478197,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200069",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200070": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200070,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 259.6680123335682,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200070",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200070,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 300.7840142864734,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200070",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200071": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200071,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 330.27201568707824,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200071",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200071,
+        "success": true,
+        "steps": 696,
+        "sim_time_s": 192.04000912141055,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200071",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200072": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200072,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 312.80401485739276,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200072",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200072,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 204.44400971056893,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200072",
+        "worker": "worker1",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200073": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200073,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 308.8640146702528,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200073",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200073,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 309.07201468013227,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200073",
+        "worker": "worker3",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    },
+    "200074": {
+      "flowdagger": {
+        "method": "flowdagger",
+        "seed": 200074,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 319.7000151849352,
+        "latent_checkpoint": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/latent_048.pkl",
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/flowdagger_200074",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      },
+      "frozen": {
+        "method": "frozen",
+        "seed": 200074,
+        "success": false,
+        "steps": 1200,
+        "sim_time_s": 293.93601396121085,
+        "latent_checkpoint": null,
+        "expert_interventions": 0,
+        "output": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/frozen_200074",
+        "worker": "worker2",
+        "source_results": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/evaluation_envseeds_200050_200074/results.jsonl"
+      }
+    }
+  },
+  "jobs": [
+    {
+      "id": "legacy_frozen_e200025",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200025,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200025",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200025,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "fixed_frozen_e200025",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200025,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200025",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200025,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "legacy_frozen_e200026",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200026,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200026",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200026,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "fixed_frozen_e200026",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200026,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200026",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200026,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "legacy_frozen_e200027",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200027,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200027",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200027,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "fixed_frozen_e200027",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200027,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200027",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200027,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "legacy_frozen_e200028",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200028,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200028",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200028,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "fixed_frozen_e200028",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200028,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200028",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200028,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "legacy_frozen_e200029",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200029,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200029",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200029,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "fixed_frozen_e200029",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200029,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200029",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200029,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "legacy_frozen_e200030",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200030,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200030",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200030,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "fixed_frozen_e200030",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200030,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200030",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200030,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "legacy_frozen_e200031",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200031,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200031",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200031,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "fixed_frozen_e200031",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200031,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200031",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200031,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "legacy_frozen_e200032",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200032,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200032",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200032,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "fixed_frozen_e200032",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200032,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200032",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200032,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "legacy_frozen_e200033",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200033,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200033",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200033,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "fixed_frozen_e200033",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200033,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200033",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200033,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "legacy_frozen_e200034",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200034,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200034",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200034,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "fixed_frozen_e200034",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200034,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200034",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200034,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "legacy_frozen_e200035",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200035,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200035",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200035,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "fixed_frozen_e200035",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200035,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200035",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200035,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "legacy_frozen_e200036",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200036,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200036",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200036,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "fixed_frozen_e200036",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200036,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200036",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200036,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "legacy_frozen_e200037",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200037,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200037",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200037,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "fixed_frozen_e200037",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200037,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200037",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200037,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "legacy_frozen_e200038",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200038,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200038",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200038,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "fixed_frozen_e200038",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200038,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200038",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200038,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "legacy_frozen_e200039",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200039,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200039",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200039,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "fixed_frozen_e200039",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200039,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200039",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200039,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "legacy_frozen_e200040",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200040,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200040",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200040,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "fixed_frozen_e200040",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200040,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200040",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200040,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "legacy_frozen_e200041",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200041,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200041",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200041,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "fixed_frozen_e200041",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200041,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200041",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200041,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "legacy_frozen_e200042",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200042,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200042",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200042,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "fixed_frozen_e200042",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200042,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200042",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200042,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "legacy_frozen_e200043",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200043,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200043",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200043,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "fixed_frozen_e200043",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200043,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200043",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200043,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "legacy_frozen_e200044",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200044,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200044",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200044,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "fixed_frozen_e200044",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200044,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200044",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200044,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "legacy_frozen_e200045",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200045,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200045",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200045,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "fixed_frozen_e200045",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200045,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200045",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200045,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "legacy_frozen_e200046",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200046,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200046",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200046,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "fixed_frozen_e200046",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200046,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200046",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200046,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "legacy_frozen_e200047",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200047,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200047",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200047,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "fixed_frozen_e200047",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200047,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200047",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200047,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "legacy_frozen_e200048",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200048,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200048",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200048,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "fixed_frozen_e200048",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200048,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200048",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200048,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "legacy_frozen_e200049",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200049,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200049",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200049,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "fixed_frozen_e200049",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200049,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200049",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200049,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "legacy_frozen_e200050",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200050,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200050",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200050,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "fixed_frozen_e200050",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200050,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200050",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200050,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "legacy_frozen_e200051",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200051,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200051",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200051,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "fixed_frozen_e200051",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200051,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200051",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200051,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "legacy_frozen_e200052",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200052,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200052",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200052,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "fixed_frozen_e200052",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200052,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200052",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200052,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "legacy_frozen_e200053",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200053,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200053",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200053,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "fixed_frozen_e200053",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200053,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200053",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200053,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "legacy_frozen_e200054",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200054,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200054",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200054,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "fixed_frozen_e200054",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200054,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200054",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200054,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "legacy_frozen_e200055",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200055,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200055",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200055,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "fixed_frozen_e200055",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200055,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200055",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200055,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "legacy_frozen_e200056",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200056,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200056",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200056,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "fixed_frozen_e200056",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200056,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200056",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200056,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "legacy_frozen_e200057",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200057,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200057",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200057,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "fixed_frozen_e200057",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200057,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200057",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200057,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "legacy_frozen_e200058",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200058,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200058",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200058,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "fixed_frozen_e200058",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200058,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200058",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200058,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "legacy_frozen_e200059",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200059,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200059",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200059,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "fixed_frozen_e200059",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200059,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200059",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200059,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "legacy_frozen_e200060",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200060,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200060",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200060,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "fixed_frozen_e200060",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200060,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200060",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200060,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "legacy_frozen_e200061",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200061,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200061",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200061,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "fixed_frozen_e200061",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200061,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200061",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200061,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "legacy_frozen_e200062",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200062,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200062",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200062,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "fixed_frozen_e200062",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200062,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200062",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200062,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "legacy_frozen_e200063",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200063,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200063",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200063,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "fixed_frozen_e200063",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200063,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200063",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200063,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "legacy_frozen_e200064",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200064,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200064",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200064,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "fixed_frozen_e200064",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200064,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200064",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200064,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "legacy_frozen_e200065",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200065,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200065",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200065,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "fixed_frozen_e200065",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200065,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200065",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200065,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "legacy_frozen_e200066",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200066,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200066",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200066,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "fixed_frozen_e200066",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200066,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200066",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200066,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "legacy_frozen_e200067",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200067,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200067",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200067,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "fixed_frozen_e200067",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200067,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200067",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200067,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "legacy_frozen_e200068",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200068,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200068",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200068,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "fixed_frozen_e200068",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200068,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200068",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200068,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "legacy_frozen_e200069",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200069,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200069",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200069,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "fixed_frozen_e200069",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200069,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200069",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200069,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "legacy_frozen_e200070",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200070,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200070",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200070,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "fixed_frozen_e200070",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200070,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200070",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200070,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "legacy_frozen_e200071",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200071,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200071",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200071,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "fixed_frozen_e200071",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200071,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200071",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200071,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "legacy_frozen_e200072",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200072,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200072",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200072,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_legacy1.sock"
+    },
+    {
+      "id": "fixed_frozen_e200072",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200072,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200072",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200072,
+      "policy_seed": 42,
+      "worker": "worker1",
+      "model_gpu": 1,
+      "simulation_gpu": 4,
+      "socket": "/tmp/fd_sealab3_20261122_fixed1.sock"
+    },
+    {
+      "id": "legacy_frozen_e200073",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200073,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200073",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200073,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_legacy3.sock"
+    },
+    {
+      "id": "fixed_frozen_e200073",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200073,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200073",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200073,
+      "policy_seed": 42,
+      "worker": "worker3",
+      "model_gpu": 3,
+      "simulation_gpu": 6,
+      "socket": "/tmp/fd_sealab3_20261122_fixed3.sock"
+    },
+    {
+      "id": "legacy_frozen_e200074",
+      "protocol": "legacy",
+      "method": "frozen",
+      "seed": 200074,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "legacy_flowdagger_e200074",
+      "protocol": "legacy",
+      "method": "flowdagger",
+      "seed": 200074,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_legacy2.sock"
+    },
+    {
+      "id": "fixed_frozen_e200074",
+      "protocol": "fixed",
+      "method": "frozen",
+      "seed": 200074,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    },
+    {
+      "id": "fixed_flowdagger_e200074",
+      "protocol": "fixed",
+      "method": "flowdagger",
+      "seed": 200074,
+      "policy_seed": 42,
+      "worker": "worker2",
+      "model_gpu": 2,
+      "simulation_gpu": 5,
+      "socket": "/tmp/fd_sealab3_20261122_fixed2.sock"
+    }
+  ],
+  "total_rollouts": 200,
+  "protocol_order": "legacy then fixed within each scene, sequential baseline/adapted; preset order, no outcome selection",
+  "reason_three_lanes": "Preserve original model GPUs1/2/3 and corresponding simulation GPUs4/5/6, preventing GPU reassignment from confounding the historical comparison.",
+  "limits": [
+    "Diagnostic reuse of old50 scenes, not independent holdout generalization.",
+    "Initial observations and recorded physical state checked for each protocol pair.",
+    "No base/head retraining and no expert intervention.",
+    "Current1600 evaluation/128 recovery queue finishes first; global scheduler lock prevents overlap.",
+    "Original legacy process instances no longer exist; this cohort uses fresh compiles. Interrupted38 remain in original directory and are not merged."
+  ],
+  "cohort": "fresh_compilation_after_original_services_exited",
+  "historical_reference_plan": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/protocol_crossover_old50_20261121/plan.json",
+  "historical_compiled_instances_preserved": false,
+  "legacy_instance_policy": "Fresh independent legacy compilation; compare against history separately, never claim original instance reuse."
+}

@@ -1,0 +1,72 @@
+{
+  "stage": "complete",
+  "updated_beijing": "2026-11-24 23:00:49",
+  "completed": 50,
+  "planned": 50,
+  "successes": 37,
+  "active": {},
+  "image_drift_seeds": [],
+  "errors": {},
+  "cohorts": {
+    "all_physical_matched": {
+      "completed": 50,
+      "successes": 37,
+      "comparisons": {
+        "frozen": {
+          "difference": 0.34,
+          "bootstrap95": [
+            0.16,
+            0.52
+          ],
+          "reference_successes": 20
+        },
+        "flowdagger": {
+          "difference": 0.32,
+          "bootstrap95": [
+            0.12,
+            0.52
+          ],
+          "reference_successes": 21
+        },
+        "recovery_sft": {
+          "difference": 0.22,
+          "bootstrap95": [
+            0.08,
+            0.36
+          ],
+          "reference_successes": 26
+        }
+      }
+    },
+    "exact_images_only": {
+      "completed": 50,
+      "successes": 37,
+      "comparisons": {
+        "frozen": {
+          "difference": 0.34,
+          "bootstrap95": [
+            0.16,
+            0.52
+          ],
+          "reference_successes": 20
+        },
+        "flowdagger": {
+          "difference": 0.32,
+          "bootstrap95": [
+            0.12,
+            0.52
+          ],
+          "reference_successes": 21
+        },
+        "recovery_sft": {
+          "difference": 0.22,
+          "bootstrap95": [
+            0.08,
+            0.36
+          ],
+          "reference_successes": 26
+        }
+      }
+    }
+  }
+}

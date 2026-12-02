@@ -1,0 +1,21 @@
+{
+  "stage": "complete",
+  "hostname": "28nhs804udlqq-0",
+  "pid": 3106997,
+  "updated_beijing": "2026-11-26 17:18:07",
+  "completed_stages": [
+    "preserve_prefix23/training",
+    "preserve_prefix23/eval_old50",
+    "preserve_prefix23/eval_new100",
+    "all23/training",
+    "all23/eval_old50",
+    "all23/eval_new100",
+    "original50/training",
+    "original50/eval_old50",
+    "original50/eval_new100"
+  ],
+  "completed_stage_count": 9,
+  "planned_stage_count": 9,
+  "planned_training_steps": 30000,
+  "planned_evaluation_episodes": 450
+}

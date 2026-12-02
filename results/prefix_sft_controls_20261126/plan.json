@@ -1,0 +1,102 @@
+{
+  "created_protocol": "prefix_sft_matched_sources_v1",
+  "hostname": "28nhs804udlqq-0",
+  "groups": [
+    "preserve_prefix23",
+    "all23",
+    "original50"
+  ],
+  "priority": "preserve-prefix train and evaluate, paired all train and evaluate, matched original-only SFT",
+  "original_episodes": 50,
+  "matched_intervention_episodes": 23,
+  "matched_episode_ids": [
+    100003,
+    100005,
+    100006,
+    100010,
+    100012,
+    100013,
+    100015,
+    100016,
+    100018,
+    100020,
+    100021,
+    100022,
+    100023,
+    100024,
+    100025,
+    100027,
+    100030,
+    100031,
+    100034,
+    100035,
+    100036,
+    100044,
+    100048
+  ],
+  "selection_files": {
+    "preserve_prefix": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/prefix_sft_controls_20261126/preserve_prefix_selection.json",
+    "all": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/prefix_sft_controls_20261126/all_selection.json"
+  },
+  "selection_sha256": {
+    "preserve_prefix": "6ea5695016f4e92c3655b220f9a54b41d29fab0d27edb4173cbb622f47df02fa",
+    "all": "5a6d000f61a6d0c973c06dff96c29b9fef9f5e54f161e8cd6b6a0c46fe2c49c9"
+  },
+  "training": {
+    "initialization": "/2025233210/lmx/paper_reproduction_2607_08877/pretrained/pi05_base",
+    "steps": 10000,
+    "global_batch": 64,
+    "seed": 42,
+    "fsdp_devices": 8,
+    "trainable": "all parameters",
+    "ema": false,
+    "optimizer": "fresh AdamW",
+    "peak_lr": 2.5e-05,
+    "decay_steps": 10000,
+    "decay_lr": 2.5e-06,
+    "warmup_steps": 1000,
+    "save_every": 1000,
+    "mixed_batch": {
+      "original": 32,
+      "intervention": 32
+    },
+    "original_only_batch": {
+      "original": 64,
+      "intervention": 0
+    },
+    "sampling": "uniform overlapping 50-frame chunks, stride 1, with replacement"
+  },
+  "evaluation": {
+    "old50": [
+      200025,
+      200074
+    ],
+    "new100": [
+      300000,
+      300099
+    ],
+    "policy_seed": 42,
+    "xla_flags": "--xla_gpu_autotune_level=0",
+    "max_time_s": 500,
+    "max_actions": 1200,
+    "expert_intervention": false,
+    "gpu_assignment": "scene index modulo 8",
+    "drift_handling": "physical/state/prompt mismatch is an execution error; image drift reported and excluded from exact-input cohort"
+  },
+  "source_scripts_sha256": {
+    "train_pretrained_mixed_sft.py": "fe9da4ecc475ee28be510fc4981b527c7a354fab883d5092cd4558d4f733b773",
+    "evaluate_sft_checkpoint.py": "85c58dd6c878bb024aa05de749321f78e53d198a0d67f61b91956447649f6822",
+    "evaluate_mixed_new100.py": "db0b30e9ba4ae6e5789471f81610e203c88664f78390ff6cb7c1a991252fb411",
+    "model_server.py": "270c1fc243725bcbc550453b72005e9c76473d87bd863bb48a5d69ff5d812e76",
+    "collect.py": "90dd9799903a00dcb20c588385a29650bad26cad2bffe8b15fe585c5dd9509fd",
+    "analyze_prefix_sft.py": "53ed9805cfdc8b2b4db8cb09c3c7d2e0ae5431f3fdae8ddf800af0087a2db755"
+  },
+  "total_training_steps": 30000,
+  "total_evaluation_episodes": 450,
+  "limitations": [
+    "one training seed",
+    "expert variants have different trajectory lengths and target layouts",
+    "23 shared successful sources do not measure expert recovery coverage",
+    "legacy 29-recovery SFT 74% is contextual, not the matched expert contrast"
+  ]
+}

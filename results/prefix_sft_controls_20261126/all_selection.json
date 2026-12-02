@@ -1,0 +1,677 @@
+{
+  "expert_variant": "all",
+  "gate": "first_failure",
+  "intervention_episodes": 23,
+  "matched_episode_ids": [
+    100003,
+    100005,
+    100006,
+    100010,
+    100012,
+    100013,
+    100015,
+    100016,
+    100018,
+    100020,
+    100021,
+    100022,
+    100023,
+    100024,
+    100025,
+    100027,
+    100030,
+    100031,
+    100034,
+    100035,
+    100036,
+    100044,
+    100048
+  ],
+  "trajectories": [
+    {
+      "environment_seed": 100003,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100003/trajectory.hdf5",
+      "sha256": "c3ef89edc07be93a7734a445c7997a8ff15981012a11ac54634b0673c3bfd557",
+      "metadata_sha256": "b50be2480f6955425a6ddbb0882260ab46f637ea83b595ccd7f764b8d17d1e60",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100003",
+      "requested_intervene_s": 70.0,
+      "actual_takeover_s": 69.86000331817195,
+      "selected_step": 208,
+      "initial_block_positions": [
+        [
+          -0.08125767111778259,
+          -0.16732296347618103,
+          0.7554631233215332
+        ],
+        [
+          -0.17355938255786896,
+          0.0460355207324028,
+          0.7554630637168884
+        ],
+        [
+          0.07756365090608597,
+          -0.030912283807992935,
+          0.7554631233215332
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100005,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100005/trajectory.hdf5",
+      "sha256": "ed5d3d12af59a19b0fdcc59c9262ad8e95ad9d1a468eacdfa0b7cdd1050841a5",
+      "metadata_sha256": "ffa776ee138021a17eda720cba1fdb76e1e760535144d0ad3cf96a0178fea602",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100005",
+      "requested_intervene_s": 110.0,
+      "actual_takeover_s": 109.84400521731004,
+      "selected_step": 346,
+      "initial_block_positions": [
+        [
+          -0.09897375106811523,
+          -0.14724647998809814,
+          0.7616027593612671
+        ],
+        [
+          -0.010322957299649715,
+          -0.11856464296579361,
+          0.7616028189659119
+        ],
+        [
+          -0.10950220376253128,
+          -0.057262152433395386,
+          0.7616026997566223
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100006,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100006/trajectory.hdf5",
+      "sha256": "33e5bc0bb9b1305a5c1d22288be83fb6296806b8da3da3290c3a04060c73edc3",
+      "metadata_sha256": "4856561559db257e3de7fb8ffbb6b702b2f26a5848d51f8d486ad8d9380c22fa",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100006",
+      "requested_intervene_s": 10.0,
+      "actual_takeover_s": 9.956000472884625,
+      "selected_step": 19,
+      "initial_block_positions": [
+        [
+          0.09831526130437851,
+          -0.07033634185791016,
+          0.7550983428955078
+        ],
+        [
+          0.21838445961475372,
+          -0.07662603259086609,
+          0.7550984025001526
+        ],
+        [
+          -0.1572907418012619,
+          -0.0737912580370903,
+          0.755098283290863
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100010,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100010/trajectory.hdf5",
+      "sha256": "3553003dd6c19c7bb9ea9319c19cf068827effc705a508011f366ca7ce8da447",
+      "metadata_sha256": "a5204504a5aef9cd80746accd27dd1bbee2d0359bf03c2cd21d83ef286cd0514",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100010",
+      "requested_intervene_s": 20.0,
+      "actual_takeover_s": 19.616000931710005,
+      "selected_step": 43,
+      "initial_block_positions": [
+        [
+          0.1749076098203659,
+          0.007323820609599352,
+          0.7605682015419006
+        ],
+        [
+          -0.25125664472579956,
+          -0.0034649495501071215,
+          0.7605679035186768
+        ],
+        [
+          0.0526224821805954,
+          -0.0047727241180837154,
+          0.7605679631233215
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100012,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100012/trajectory.hdf5",
+      "sha256": "88e571d6493502083815dab49451979e510ab54ac75a260e614d30695ab9b090",
+      "metadata_sha256": "75d4014f81073218aa8fce1d4f0a79386f1ecb5132fd6260eef6e0451fe0e648",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100012",
+      "requested_intervene_s": 50.0,
+      "actual_takeover_s": 49.76000236347318,
+      "selected_step": 167,
+      "initial_block_positions": [
+        [
+          -0.07665795087814331,
+          -0.15141358971595764,
+          0.7645562291145325
+        ],
+        [
+          0.2577887177467346,
+          0.04627528786659241,
+          0.7645561695098877
+        ],
+        [
+          0.08235330134630203,
+          -0.0016492590075358748,
+          0.7645561695098877
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100013,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100013/trajectory.hdf5",
+      "sha256": "210b5e54bb11a8f43cf8b494ad5d2b4b317d7674c8733f8415cf00a7167b5569",
+      "metadata_sha256": "1df0a7bb52b09bbb027da4f98ab42c6530eea440158803920062b04a5643ade6",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100013",
+      "requested_intervene_s": 20.0,
+      "actual_takeover_s": 19.94800094747916,
+      "selected_step": 46,
+      "initial_block_positions": [
+        [
+          0.13341057300567627,
+          -0.027449987828731537,
+          0.7632196545600891
+        ],
+        [
+          -0.2700464427471161,
+          -0.016811395063996315,
+          0.7632200121879578
+        ],
+        [
+          -0.13129465281963348,
+          -0.02537042275071144,
+          0.7632197737693787
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100015,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100015/trajectory.hdf5",
+      "sha256": "a31dbd965c22b9cdccc32fc9535387b0d4484da97280592d3db8f2872fee4f36",
+      "metadata_sha256": "5367dc58e7878a5a10a324646a2a9543c321d0ed885f57a84b4d846e8dd5806b",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100015",
+      "requested_intervene_s": 20.0,
+      "actual_takeover_s": 19.92400094633922,
+      "selected_step": 49,
+      "initial_block_positions": [
+        [
+          0.26737406849861145,
+          -0.06552372872829437,
+          0.7570746541023254
+        ],
+        [
+          0.1172279492020607,
+          -0.04354235157370567,
+          0.757074773311615
+        ],
+        [
+          -0.0835806354880333,
+          -0.002861710963770747,
+          0.757074773311615
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100016,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100016/trajectory.hdf5",
+      "sha256": "6684b69fde003d89204b379d0976e4a6b69a680a934ba624941e33e606fdae16",
+      "metadata_sha256": "6964d92ef72967b5c0cf7f38fe5828ae949b3d2396b62f158da0ec4c4ffa1cb7",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100016",
+      "requested_intervene_s": 60.0,
+      "actual_takeover_s": 59.9920028494671,
+      "selected_step": 181,
+      "initial_block_positions": [
+        [
+          -0.08023444563150406,
+          -0.1518726944923401,
+          0.7603345513343811
+        ],
+        [
+          0.2108355611562729,
+          -0.022278279066085815,
+          0.760334849357605
+        ],
+        [
+          0.09933877736330032,
+          -0.06360586732625961,
+          0.7603346109390259
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100018,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100018/trajectory.hdf5",
+      "sha256": "d6cc7fd2fd68a90b2720320d723b9bbe191702f86a20d3a75e3af3e792618c93",
+      "metadata_sha256": "57b47e2f93bc46f7faeedc68ad56a8781d47de703810b4c12f1be2fa948335e0",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100018",
+      "requested_intervene_s": 20.0,
+      "actual_takeover_s": 19.588000930380076,
+      "selected_step": 43,
+      "initial_block_positions": [
+        [
+          -0.2440393716096878,
+          0.04884204640984535,
+          0.7557852864265442
+        ],
+        [
+          0.14980922639369965,
+          -0.05163319781422615,
+          0.7557852864265442
+        ],
+        [
+          0.2132015824317932,
+          0.03205412998795509,
+          0.755785346031189
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100020,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100020/trajectory.hdf5",
+      "sha256": "a5713bbd6d02c66fad528a5491fbc15e287dbf35d2dc6ae509dc2bc7fb135c27",
+      "metadata_sha256": "692b7fde8221aa2d25c36e57f7e4ace09c942ffbd5a1eab8c95492efdd7f95a4",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100020",
+      "requested_intervene_s": 10.0,
+      "actual_takeover_s": 9.812000466044992,
+      "selected_step": 19,
+      "initial_block_positions": [
+        [
+          -0.26763442158699036,
+          -0.046498388051986694,
+          0.763619065284729
+        ],
+        [
+          0.16383464634418488,
+          0.04006626084446907,
+          0.7636186480522156
+        ],
+        [
+          0.2626071870326996,
+          -0.05038672685623169,
+          0.7636187076568604
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100021,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100021/trajectory.hdf5",
+      "sha256": "7bea8da864a08007f0e64aba1169a74402dbb31388c60fa85e6cd89b81c6923a",
+      "metadata_sha256": "73552962ccb4f4883c99c599a814f1cb06e635e92eba2b94947731a0787f8faf",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100021",
+      "requested_intervene_s": 20.0,
+      "actual_takeover_s": 19.804000940639526,
+      "selected_step": 44,
+      "initial_block_positions": [
+        [
+          -0.2596268057823181,
+          -0.027333879843354225,
+          0.7600796222686768
+        ],
+        [
+          -0.0922708734869957,
+          -0.05944643169641495,
+          0.7600796818733215
+        ],
+        [
+          0.20606279373168945,
+          -0.05616796016693115,
+          0.7600795030593872
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100022,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100022/trajectory.hdf5",
+      "sha256": "96b155b4f707b56f4c2bccf6df8b04b6e85fdacbf80bbbc8ed59ed2b9dfc6894",
+      "metadata_sha256": "0cedc01198047bdeab09980c56c68230566f1c29220ce4d14d7d312e46348f0b",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100022",
+      "requested_intervene_s": 10.0,
+      "actual_takeover_s": 9.876000469084829,
+      "selected_step": 20,
+      "initial_block_positions": [
+        [
+          0.19806170463562012,
+          -0.07839226722717285,
+          0.7585254907608032
+        ],
+        [
+          0.09420328587293625,
+          -0.03078012354671955,
+          0.7585253715515137
+        ],
+        [
+          0.21863847970962524,
+          0.025028936564922333,
+          0.7585253715515137
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100023,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100023/trajectory.hdf5",
+      "sha256": "c2bfc7e8c89fe824a0ed7f8984ecabc4fe5945ad31b4898e7362a252001acd33",
+      "metadata_sha256": "0740f21b244a5f5e9cd3ac9c3ea9330fffc33696610806d8f5962cf9adbe51a2",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100023",
+      "requested_intervene_s": 60.0,
+      "actual_takeover_s": 59.9120028456673,
+      "selected_step": 185,
+      "initial_block_positions": [
+        [
+          -0.08475781977176666,
+          -0.13587142527103424,
+          0.7571835517883301
+        ],
+        [
+          0.2795804738998413,
+          -0.06435875594615936,
+          0.7571836113929749
+        ],
+        [
+          -0.13447138667106628,
+          -0.0315161794424057,
+          0.7571836113929749
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100024,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100024/trajectory.hdf5",
+      "sha256": "9ee2938eb0ee922c3ccf9bea348f274d36a71eb00a5a366f4a70be44e869e9d7",
+      "metadata_sha256": "b6844feff9291f26cd1490114a8c81bd4860bec3ac07bead00781a1f6198b79e",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100024",
+      "requested_intervene_s": 40.0,
+      "actual_takeover_s": 39.88000189419836,
+      "selected_step": 122,
+      "initial_block_positions": [
+        [
+          -0.06256203353404999,
+          -0.12826792895793915,
+          0.8038766980171204
+        ],
+        [
+          -0.09877852350473404,
+          -0.0459057055413723,
+          0.757145881652832
+        ],
+        [
+          0.1877148151397705,
+          0.006632728036493063,
+          0.7571459412574768
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100025,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100025/trajectory.hdf5",
+      "sha256": "f7d083079904267e6ef868364f2ff2217aa1d8bdc916dc5004ee2069c003909e",
+      "metadata_sha256": "e60600833d87058132104d616b7101656625dd999e45e19034dd828d6a3411bb",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100025",
+      "requested_intervene_s": 60.0,
+      "actual_takeover_s": 59.92000284604728,
+      "selected_step": 183,
+      "initial_block_positions": [
+        [
+          -0.07923963665962219,
+          -0.1539907306432724,
+          0.764619767665863
+        ],
+        [
+          0.10261150449514389,
+          -0.05700266733765602,
+          0.7646198272705078
+        ],
+        [
+          -0.12433142215013504,
+          -0.02193494141101837,
+          0.7646198868751526
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100027,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100027/trajectory.hdf5",
+      "sha256": "b16dbeae1b8e7eb1e423138c5a6834f522a78a43d07b50cc9ac9ee4bed153531",
+      "metadata_sha256": "9fa60abd5fd82a61a2fbb225c9fc2e859be87144820678d295991791f08fc984",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100027",
+      "requested_intervene_s": 50.0,
+      "actual_takeover_s": 49.624002357013524,
+      "selected_step": 164,
+      "initial_block_positions": [
+        [
+          -0.09067707508802414,
+          -0.17105849087238312,
+          0.7607417702674866
+        ],
+        [
+          -0.13543881475925446,
+          -0.011915139853954315,
+          0.760741651058197
+        ],
+        [
+          0.1559915840625763,
+          -0.0012917971471324563,
+          0.7607418298721313
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100030,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100030/trajectory.hdf5",
+      "sha256": "31bf2e2d1c86b0b28184a58b752f2ce52c7cc9f4bb9ebed7dfbebd79ea6e05fc",
+      "metadata_sha256": "e94af0003870bf1598b304ede5bef7d4b83c3fe46c14f0011da3d3b30bb77296",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100030",
+      "requested_intervene_s": 18.4,
+      "actual_takeover_s": 17.980000854004174,
+      "selected_step": 40,
+      "initial_block_positions": [
+        [
+          0.16862119734287262,
+          0.012061643414199352,
+          0.764801025390625
+        ],
+        [
+          -0.26390784978866577,
+          0.0026950491592288017,
+          0.7639861106872559
+        ],
+        [
+          0.27689415216445923,
+          0.014270626939833164,
+          0.7639861106872559
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100031,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100031/trajectory.hdf5",
+      "sha256": "26c2f77d0e1d28f9f5717b1b763b022a0cc69d61dbe6f9f229e7656e38336916",
+      "metadata_sha256": "946d383e3dfc20bf858a4cc5d014b48d6cb73b6f0f52a555b757809a770e47cc",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100031",
+      "requested_intervene_s": 60.0,
+      "actual_takeover_s": 59.884002844337374,
+      "selected_step": 179,
+      "initial_block_positions": [
+        [
+          -0.09205695986747742,
+          -0.1480918526649475,
+          0.7635990381240845
+        ],
+        [
+          -0.1742313951253891,
+          -0.02239879034459591,
+          0.7635988593101501
+        ],
+        [
+          -0.050492700189352036,
+          -0.00467633455991745,
+          0.763598620891571
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100034,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100034/trajectory.hdf5",
+      "sha256": "ecedc1e859fc7279b70825a8f3fbc1ef210163982a494860285b19bb33275fa9",
+      "metadata_sha256": "b60f3df64777ee6bc82d5e7b5738b97a08dbcaf96f1f41a12c9d97fce0dc276d",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100034",
+      "requested_intervene_s": 60.0,
+      "actual_takeover_s": 59.58800283027813,
+      "selected_step": 190,
+      "initial_block_positions": [
+        [
+          -0.06726592034101486,
+          -0.11953434348106384,
+          0.7561152577400208
+        ],
+        [
+          0.2107020765542984,
+          -0.037516314536333084,
+          0.7561153769493103
+        ],
+        [
+          -0.19004660844802856,
+          -0.05200989544391632,
+          0.7561152577400208
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100035,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100035/trajectory.hdf5",
+      "sha256": "c2183ca81e9e73f6106a738a56d228b507bd27809c78019b23379cfe6bf690a5",
+      "metadata_sha256": "61de48eb54104501b2acd7a18c186f2c5ec9cb4f6f086f57de22d92e295c98fb",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100035",
+      "requested_intervene_s": 10.0,
+      "actual_takeover_s": 9.880000469274819,
+      "selected_step": 19,
+      "initial_block_positions": [
+        [
+          0.11409947276115417,
+          -0.03982451930642128,
+          0.7617763876914978
+        ],
+        [
+          -0.2672232985496521,
+          -0.07326825708150864,
+          0.7617764472961426
+        ],
+        [
+          0.22398315370082855,
+          0.012773112393915653,
+          0.7617763876914978
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100036,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100036/trajectory.hdf5",
+      "sha256": "812a5466a34867b165e036714416367e834e5654229c6fbc4deb28caad3e5a34",
+      "metadata_sha256": "32cd6ddf7d3b6e8841e9ccf6cd0df0f506faafac135a554f495871a6baed62b0",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100036",
+      "requested_intervene_s": 60.0,
+      "actual_takeover_s": 59.50800282647833,
+      "selected_step": 178,
+      "initial_block_positions": [
+        [
+          -0.08964253216981888,
+          -0.13505946099758148,
+          0.7588249444961548
+        ],
+        [
+          -0.2118435800075531,
+          -0.07703166455030441,
+          0.7588249444961548
+        ],
+        [
+          0.23403708636760712,
+          -0.05276354029774666,
+          0.7588250041007996
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100044,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100044/trajectory.hdf5",
+      "sha256": "b9403a6394d5f7fadbf68d1fb18eee56bd88334140444d9b4732666dbc63f031",
+      "metadata_sha256": "f159c6fe07d3c5a89aca1f3bd00eedc9ed3b4c9254fc23aad84b6be26b58b1ac",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100044",
+      "requested_intervene_s": 60.0,
+      "actual_takeover_s": 59.93200284661725,
+      "selected_step": 177,
+      "initial_block_positions": [
+        [
+          -0.08831150829792023,
+          -0.14292195439338684,
+          0.7551602721214294
+        ],
+        [
+          -0.12105204910039902,
+          -0.046428266912698746,
+          0.7551602125167847
+        ],
+        [
+          -0.26906144618988037,
+          -0.05467524752020836,
+          0.7551602721214294
+        ]
+      ],
+      "preserved_prefix": 0
+    },
+    {
+      "environment_seed": 100048,
+      "path": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/controls_20261121/recoveries/recovery_first_failure_all_e100048/trajectory.hdf5",
+      "sha256": "974dbec92b57aa9c52ce841cca8c4c2f2c3189c8fc478d158d7c0af64c8d9f55",
+      "metadata_sha256": "6e3728d04d99483d4057416f165a840fa92bdb8b9d02de24b2e6032fb4d25fa9",
+      "source": "/2025233210/lmx/paper_reproduction_2607_08877/artifacts/adaptation_seed42/rollout_100048",
+      "requested_intervene_s": 60.0,
+      "actual_takeover_s": 59.58800283027813,
+      "selected_step": 179,
+      "initial_block_positions": [
+        [
+          -0.07462072372436523,
+          -0.16379718482494354,
+          0.7599710822105408
+        ],
+        [
+          -0.16431201994419098,
+          0.034958578646183014,
+          0.7599713206291199
+        ],
+        [
+          -0.07581251859664917,
+          -0.027454227209091187,
+          0.7599710822105408
+        ]
+      ],
+      "preserved_prefix": 0
+    }
+  ],
+  "selection": "Same source episodes successful for both experts; all recovery outcomes remain in original report"
+}

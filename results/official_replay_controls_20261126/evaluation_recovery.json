@@ -1,0 +1,12 @@
+{
+  "recovered_beijing": "2026-11-29 13:41:09",
+  "heads_sha256": {
+    "42": "f357ccfa691cf5683bdb9eabec70a7c5b7174a4481c2460788b2e43f782795c3",
+    "43": "ea900668538f80e37287d77e1b18b46eb8f53836154d9eb46e5bcda6d9bf0151",
+    "44": "46b183552bd1064f3793774ff6694d269b2298d871ba7f9f26f99d14868ee480"
+  },
+  "reason": "wrapper tried saving checkpoint4000 a second time after upstream already saved it",
+  "training_changes": "none; restored already completed upstream checkpoints",
+  "runner_sha256": "1eeb982c4603d0a8c8bab048b69bad55373851898adc0cc44ec9b65ef0c23189",
+  "original_plan_sha256": "bdb475952f73c7648bb801bffed69bf08b2976b19983e1c41d641940be20f5f4"
+}

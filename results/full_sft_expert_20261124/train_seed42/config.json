@@ -1,0 +1,13 @@
+{
+  "base_checkpoint": "/2025233210/lmx/RoboTwin/policy/pi05/checkpoints/pi05_robotwin_8gpu_bs64_10k_blocks_ranking_rgb/blocks_ranking_rgb_8gpu/10000",
+  "seed": 42,
+  "batch_size": 32,
+  "steps": 1000,
+  "fsdp_devices": 8,
+  "trainable": "all model parameters",
+  "optimizer": "AdamW reset",
+  "ema": false,
+  "peak_lr": 1e-05,
+  "save_interval": 250,
+  "normalization_asset": "blocks_ranking_rgb-aloha-agilex_clean_50-50"
+}
